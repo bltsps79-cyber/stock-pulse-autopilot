@@ -7,7 +7,7 @@ DTSTAMP:20261208T174454Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261222
 SUMMARY:Stock Pulse 雙週 AI 操盤檢討（檢視 10 套方案與 Action 好壞）
-DESCRIPTION:回到 Stock Pulse 檢討 10 套 AI 自主操盤方案過去 2 星期的持倉與每筆 BUY/SELL Action 好壞表現。\n網址：https://bltsps79-cyber.github.io/stock-pulse-autopilot
+DESCRIPTION:回到 Stock Pulse 檢討 10 套 AI 自主操盤方案過去 2 星期的持倉與每筆 BUY/SELL Action 好壞表現。\n網址：https://stephen0002-stock-pulse-autopilot.static.hf.space
 BEGIN:VALARM
 TRIGGER:-PT0M
 ACTION:DISPLAY
