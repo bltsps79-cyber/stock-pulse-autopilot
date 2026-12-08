@@ -1,4 +1,7 @@
 (() => {
+  const IS_STATIC_PAGES =
+    window.location.hostname.endsWith("github.io") || window.location.protocol === "file:";
+
   const state = {
     data: null,
     activeView: "autopilot",
@@ -970,26 +973,32 @@
       });
     });
 
-    // Autopilot manual tick button
+    // Autopilot manual tick / cloud refresh button
     $("ap-tick-btn").addEventListener("click", async () => {
       const btn = $("ap-tick-btn");
       const fb = $("ap-tick-feedback");
       btn.disabled = true;
-      btn.textContent = "掃描新聞與決策中...";
+      btn.textContent = IS_STATIC_PAGES ? "同步雲端最新數據..." : "掃描新聞與決策中...";
       try {
-        const res = await fetch("/api/autopilot/tick", { method: "POST" });
-        const data = await res.json();
-        if (res.ok && data.ok) {
-          fb.textContent = `已完成第 ${data.cycle_count} 輪掃描：新閱讀 ${data.fresh_news} 篇新聞、執行 ${data.new_actions} 筆買賣調整（耗時 ${data.duration_ms}ms）。`;
-          fb.className = "inline-feedback success";
+        if (IS_STATIC_PAGES) {
           await loadAutopilot(true);
+          fb.textContent = "已同步 GitHub 24/7 雲端引擎最新持倉、新聞閱讀與買賣決定！";
+          fb.className = "inline-feedback success";
         } else {
-          fb.textContent = "本輪掃描暫無可用更新，系統將自動重試。";
-          fb.className = "inline-feedback error";
+          const res = await fetch("/api/autopilot/tick", { method: "POST" });
+          const data = await res.json();
+          if (res.ok && data.ok) {
+            fb.textContent = `已完成第 ${data.cycle_count} 輪掃描：新閱讀 ${data.fresh_news} 篇新聞、執行 ${data.new_actions} 筆買賣調整（耗時 ${data.duration_ms}ms）。`;
+            fb.className = "inline-feedback success";
+            await loadAutopilot(true);
+          } else {
+            fb.textContent = "本輪掃描暫無可用更新，系統將自動重試。";
+            fb.className = "inline-feedback error";
+          }
         }
       } finally {
         btn.disabled = false;
-        btn.textContent = "立即掃描決策";
+        btn.textContent = IS_STATIC_PAGES ? "刷新最新數據" : "立即掃描決策";
       }
     });
 
@@ -1138,7 +1147,10 @@
       return;
     }
     try {
-      const res = await fetch("/api/autopilot", { cache: "no-store" });
+      const url = IS_STATIC_PAGES
+        ? `./data/autopilot.json?t=${Date.now()}`
+        : "/api/autopilot";
+      const res = await fetch(url, { cache: "no-store" });
       if (!res.ok) return;
       const payload = await res.json();
       state.autopilotData = payload;
@@ -1161,6 +1173,12 @@
     const ov = d.overview || {};
     const aud = d.audit || {};
 
+    if (st.session) {
+      $("session-label").textContent = st.session.label || "美股監控中";
+      $("et-clock").textContent = st.session.et_time || "";
+      $("session-dot").className = `status-dot ${st.session.code || "closed"}`;
+    }
+
     // Topbar & Hero
     $("ap-top-news-count").textContent = `${st.news_read_total ?? 0} 篇`;
     $("ap-top-action-count").textContent = `${st.total_actions ?? 0} 筆`;
@@ -1171,7 +1189,9 @@
 
     if (st.last_cycle_at) {
       const t = new Date(st.last_cycle_at);
-      $("ap-last-cycle-text").textContent = `最新自主掃描 ${t.toLocaleTimeString("zh-TW")}（每 ${Math.round((st.interval_sec || 180) / 60)} 分鐘自動巡航）`;
+      $("ap-last-cycle-text").textContent = IS_STATIC_PAGES
+        ? `最新雲端自主掃描 ${t.toLocaleString("zh-TW", { hour12: false })}（GitHub Actions 24/7 自動巡航）`
+        : `最新自主掃描 ${t.toLocaleTimeString("zh-TW")}（每 ${Math.round((st.interval_sec || 180) / 60)} 分鐘自動巡航）`;
     }
 
     // 2-week reminder card + Google Calendar deep link
@@ -1182,7 +1202,7 @@
       : `距離檢討日尚餘 ${rev.days_left ?? 14} 天 ${rev.hours_left ?? 0} 小時`;
 
     const gcalDate = dueDate.replace(/-/g, "");
-    const pageUrl = window.location.origin;
+    const pageUrl = st.public_url || window.location.href.split("#")[0].split("?")[0];
     const gcalTitle = encodeURIComponent("Stock Pulse 雙週 AI 操盤檢討（檢視 10 套方案與 Action 好壞）");
     const gcalDetails = encodeURIComponent(
       `2 星期檢討時間到！一鍵進入 Stock Pulse 查看 10 套 AI 自主持倉與過去 14 天所有 BUY/SELL 決策審計報告：\n${pageUrl}`
@@ -1296,6 +1316,10 @@
     hBody.querySelectorAll("[data-jump-sym]").forEach((btn) => {
       btn.addEventListener("click", async () => {
         const sym = btn.dataset.jumpSym;
+        if (IS_STATIC_PAGES) {
+          window.open(`https://finance.yahoo.com/quote/${encodeURIComponent(sym)}`, "_blank", "noopener,noreferrer");
+          return;
+        }
         switchMainView("terminal");
         if (state.data && state.data.stocks && state.data.stocks.some((st) => st.symbol === sym)) {
           selectSymbol(sym);
@@ -1444,15 +1468,22 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    initCharts();
     bindEvents();
-    connectSSE();
+    if (IS_STATIC_PAGES) {
+      $("nav-terminal-btn")?.classList.add("hidden");
+      $("settings-btn")?.classList.add("hidden");
+      $("apd-load-terminal-btn")?.classList.add("hidden");
+      $("ap-tick-btn").textContent = "刷新最新數據";
+      $("ap-review-form")?.classList.add("hidden");
+    } else {
+      initCharts();
+      connectSSE();
+    }
     loadAutopilot(true);
-    // Keep Autopilot HQ fresh every 30s automatically
     setInterval(() => {
       if (state.activeView === "autopilot") {
         loadAutopilot(true);
       }
-    }, 30000);
+    }, IS_STATIC_PAGES ? 60000 : 30000);
   });
 })();
