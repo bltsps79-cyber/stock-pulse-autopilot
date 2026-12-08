@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Pulse Autopilot — 24/7 AI 自主操盤、即時新聞決策與美股終端</title>
+  <meta name="description" content="24/7 無間斷運行的 AI 自主美股操盤與即時新聞分析系統，透明公開 10 套挑戰年化 20% 方案的即時持倉、每筆買賣決定與雙週檢討報告。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=5" />
+  <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">SP</span>
+        <div class="brand-text">
+          <h1>Stock Pulse Autopilot</h1>
+          <span class="brand-sub">24/7 AI 自主操盤 · 即時新聞決策 · SEC 聰明錢</span>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="主功能切換">
+        <button type="button" id="nav-autopilot-btn" class="nav-pill active" data-view="autopilot">AI 自主持倉與買賣決定</button>
+        <button type="button" id="nav-terminal-btn" class="nav-pill" data-view="terminal">即時行情與 SEC 終端</button>
+      </nav>
+      <div class="session-status" id="session-status" title="美東時間交易時段">
+        <span class="status-dot" id="session-dot"></span>
+        <span id="session-label">連線中...</span>
+        <span class="et-clock mono" id="et-clock">--:-- ET</span>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="engine-meta">
+        <span class="meta-item">
+          <span class="meta-label">自主引擎</span>
+          <span class="meta-val up" id="ap-engine-badge">24/7 運行中</span>
+        </span>
+        <span class="meta-item">
+          <span class="meta-label">已讀新聞</span>
+          <span class="meta-val mono" id="ap-top-news-count">0 篇</span>
+        </span>
+        <span class="meta-item">
+          <span class="meta-label">已執行決策</span>
+          <span class="meta-val mono" id="ap-top-action-count">0 筆</span>
+        </span>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="ap-tick-btn" class="btn btn-primary" type="button">立即掃描決策</button>
+        <button id="settings-btn" class="btn btn-ghost" type="button">推播設定</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- VIEW 1 (DEFAULT): 24/7 AUTONOMOUS AI PORTFOLIO HQ         -->
+  <!-- ========================================================= -->
+  <div id="view-autopilot" class="autopilot-view">
+    <!-- Hero Status & 2-Week Review Countdown Banner -->
+    <section class="panel ap-hero">
+      <div class="ap-hero-left">
+        <div class="regime-kicker">
+          <span class="live-pulse-dot" aria-hidden="true"></span>
+          無間斷自主運行中 · 基準建倉日 <span id="ap-start-date">--</span> · 已自動掃描 <span id="ap-cycle-count" class="mono">0</span> 輪 · <span id="ap-storage-label">--</span>
+        </div>
+        <h2>10 套 AI 自主實盤組合（每套模擬資金 $100,000，合計 $1,000,000）</h2>
+        <p class="regime-desc">
+          背景程式每 3 分鐘自動讀取全市場最新報價、技術指標、即時財經新聞催化劑與 SEC Form 4 / 13F 聰明錢異動，不需人工干預即自動執行加碼、減碼、停損與停利，並完整記錄每筆決策理由供 2 星期後逐筆檢討好與壞。
+        </p>
+        <div id="ap-tick-feedback" class="inline-feedback"></div>
+      </div>
+
+      <div class="ap-reminder-card" id="ap-reminder-card">
+        <div class="ap-rem-top">
+          <span class="review-badge">2 星期檢討倒數</span>
+          <span class="mono ap-rem-date" id="ap-due-date">2026-12-22</span>
+        </div>
+        <div class="ap-rem-countdown mono" id="ap-countdown-text">距離檢討日尚餘 -- 天</div>
+        <p class="ap-rem-sub">為確保 2 星期後準時提醒你回來檢討 AI 每個 Action 的好壞，可一鍵加入行事曆或在「推播設定」綁定 Discord/Slack：</p>
+        <div class="ap-rem-actions">
+          <a id="ap-gcal-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">加入 Google 行事曆提醒</a>
+          <a class="btn btn-secondary" href="./data/reminder.ics" download>下載 .ics 提醒</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 High-Level Overview Metrics -->
+    <section class="ap-kpi-row" aria-label="總資產與勝率總覽">
+      <div class="panel ap-kpi-card">
+        <span class="kv-label">10 套總模擬淨值（初始 $1,000,000）</span>
+        <div class="ap-kpi-main mono" id="ap-total-equity">--</div>
+        <div class="ap-kpi-sub mono" id="ap-total-pnl">累計損益 --</div>
+      </div>
+      <div class="panel ap-kpi-card">
+        <span class="kv-label">同期大盤基準表現</span>
+        <div class="ap-kpi-main mono" id="ap-bench-spy">SPY --</div>
+        <div class="ap-kpi-sub mono" id="ap-bench-qqq">QQQ --</div>
+      </div>
+      <div class="panel ap-kpi-card">
+        <span class="kv-label">目前領先 / 落後方案</span>
+        <div class="ap-kpi-main" id="ap-leader-text">--</div>
+        <div class="ap-kpi-sub" id="ap-laggard-text">--</div>
+      </div>
+      <div class="panel ap-kpi-card">
+        <span class="kv-label">AI 買賣決定事後驗證勝率</span>
+        <div class="ap-kpi-main mono" id="ap-win-rate">--</div>
+        <div class="ap-kpi-sub mono" id="ap-win-breakdown">好決策 -- / 待檢討 --</div>
+      </div>
+    </section>
+
+    <!-- Sub-Navigation Tabs inside Autopilot -->
+    <div class="ap-subtabs" id="ap-subtabs" role="tablist" aria-label="自主操盤分區">
+      <button type="button" data-ap-tab="portfolios" class="active">10 套實盤持倉與買賣決定</button>
+      <button type="button" data-ap-tab="news">AI 即時新聞閱讀紀錄 (<span id="ap-news-tab-badge">0</span>)</button>
+      <button type="button" data-ap-tab="audit">2 星期 Action 好壞檢討報告</button>
+    </div>
+
+    <!-- SUB-TAB A: PORTFOLIOS + LIVE HOLDINGS + BUY/SELL ACTION FEED -->
+    <div id="ap-panel-portfolios" class="ap-tab-panel">
+      <!-- 10 Portfolios Comparison Table -->
+      <section class="panel">
+        <div class="panel-header">
+          <div class="panel-title-group">
+            <h2>10 套自主運行方案總覽（點擊任一方案查看即時持倉與完整邏輯）</h2>
+            <span class="panel-caption" id="ap-last-cycle-text">等待最新一輪自主掃描...</span>
+          </div>
+          <div class="strat-sort-controls" id="ap-sort-controls">
+            <span class="meta-label">排序：</span>
+            <button type="button" data-sort="id" class="active">編號 S01–S10</button>
+            <button type="button" data-sort="return">實盤報酬</button>
+            <button type="button" data-sort="cagr_3y">3年 CAGR</button>
+            <button type="button" data-sort="sharpe">夏普比率</button>
+            <button type="button" data-sort="max_dd">最低回撤</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="market-table strat-table">
+            <thead>
+              <tr>
+                <th>方案名稱</th>
+                <th>風格定位</th>
+                <th class="num">即時淨值</th>
+                <th class="num">實盤報酬</th>
+                <th class="num">Alpha vs SPY</th>
+                <th class="num">現金比例</th>
+                <th class="num">決策數</th>
+                <th class="num">3年 CAGR</th>
+                <th class="num">歷史回撤</th>
+              </tr>
+            </thead>
+            <tbody id="ap-portfolios-body">
+              <tr><td colspan="9" class="loading-cell">正在載入 10 套 AI 自主實盤持倉...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Master-Detail: Left = Selected Portfolio Real Holdings & Thesis | Right = Live AI Action Journal -->
+      <div class="ap-split-layout">
+        <section class="panel strat-reader" id="ap-detail-panel">
+          <div class="strat-reader-header">
+            <div>
+              <div class="strat-reader-badges">
+                <span class="signal-badge bullish" id="apd-id-badge">S10</span>
+                <span class="sector-tag" id="apd-style-badge">--</span>
+                <span class="sector-tag" id="apd-risk-badge">--</span>
+                <span class="sector-tag" id="apd-target-badge">--</span>
+              </div>
+              <h2 id="apd-title">請選擇上方方案查看即時持倉</h2>
+            </div>
+            <button type="button" id="apd-load-terminal-btn" class="btn btn-secondary">在終端盯盤此組合</button>
+          </div>
+
+          <div class="sr-kpi-strip" id="apd-kpi-strip"></div>
+
+          <div class="sr-holdings-section">
+            <div class="block-header">
+              <h3>AI 目前真實模擬持倉明細（點擊代號查看 K 線與 SEC Form 4 / 13F）</h3>
+              <span class="panel-caption" id="apd-cash-summary">剩餘戰術現金 --</span>
+            </div>
+            <div class="sm-table-wrap">
+              <table class="sm-table">
+                <thead>
+                  <tr>
+                    <th>代號</th>
+                    <th class="num">倉位%</th>
+                    <th class="num">持有股數</th>
+                    <th class="num">平均成本</th>
+                    <th class="num">即時現價</th>
+                    <th class="num">市值</th>
+                    <th class="num">未實現損益</th>
+                    <th>技術訊號</th>
+                  </tr>
+                </thead>
+                <tbody id="apd-holdings-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sr-prose-grid">
+            <div class="sr-prose-box">
+              <h3>市場方向預測</h3>
+              <p id="apd-market-dir"></p>
+            </div>
+            <div class="sr-prose-box">
+              <h3>自主選股與風控邏輯</h3>
+              <p id="apd-logic"></p>
+            </div>
+          </div>
+
+          <div class="sr-pros-cons">
+            <div class="sr-pc-card pros">
+              <h3>優勢檢核點</h3>
+              <ul id="apd-strengths"></ul>
+            </div>
+            <div class="sr-pc-card cons">
+              <h3>潛在缺點（2 週檢討焦點）</h3>
+              <ul id="apd-weaknesses"></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right Rail: Live AI BUY / SELL Action Journal -->
+        <aside class="panel ap-actions-panel">
+          <div class="panel-header compact">
+            <h2>AI 買賣決定即時日誌</h2>
+            <div class="mini-filter" id="ap-action-filter">
+              <button type="button" data-afilter="all" class="active">全部</button>
+              <button type="button" data-afilter="dynamic">盤中調整</button>
+              <button type="button" data-afilter="BUY">買進</button>
+              <button type="button" data-afilter="SELL">賣出</button>
+              <button type="button" data-afilter="selected">此方案</button>
+            </div>
+          </div>
+          <div class="ap-action-feed" id="ap-action-feed">
+            <div class="empty-state">正在載入 AI 買賣決策日誌...</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- SUB-TAB B: AI CONTINUOUS LIVE NEWS READER -->
+    <div id="ap-panel-news" class="ap-tab-panel hidden">
+      <section class="panel">
+        <div class="panel-header">
+          <div class="panel-title-group">
+            <h2>AI 24/7 持續閱讀即時新聞日誌</h2>
+            <span class="panel-caption">每則新聞皆經事件催化與情緒解析，符合條件即自動觸發對應方案加減碼</span>
+          </div>
+          <div class="mini-filter" id="ap-news-filter">
+            <button type="button" data-nfilter="all" class="active">全部新聞</button>
+            <button type="button" data-nfilter="bullish">利多催化</button>
+            <button type="button" data-nfilter="bearish">利空風險</button>
+            <button type="button" data-nfilter="triggered">已觸發交易</button>
+          </div>
+        </div>
+        <div class="ap-news-grid" id="ap-news-grid">
+          <div class="empty-state">AI 正在持續讀取最新美股財經新聞...</div>
+        </div>
+      </section>
+    </div>
+
+    <!-- SUB-TAB C: 2-WEEK ACTION AUDIT REPORT -->
+    <div id="ap-panel-audit" class="ap-tab-panel hidden">
+      <div class="strat-detail-layout">
+        <section class="panel strat-reader">
+          <div class="block-header">
+            <h2>2 星期 AI Action 好與壞自動審計報告</h2>
+            <span class="panel-caption">自動比對「成交當下價格 vs 目前最新市價」，驗證每一筆買進與賣出決策是好是壞</span>
+          </div>
+
+          <div class="sr-pros-cons">
+            <div class="sr-pc-card pros">
+              <h3>做得最好的 5 筆 Action（正報酬／成功避險）</h3>
+              <div class="audit-action-list" id="ap-best-actions"></div>
+            </div>
+            <div class="sr-pc-card cons">
+              <h3>做得最差／待檢討的 5 筆 Action（買後下跌／賣飛）</h3>
+              <div class="audit-action-list" id="ap-worst-actions"></div>
+            </div>
+          </div>
+        </section>
+
+        <aside class="panel review-panel">
+          <div class="panel-header compact">
+            <h2>雙週檢討存檔紀錄簿</h2>
+            <span class="panel-caption" id="ap-review-count">0 次檢討</span>
+          </div>
+          <form id="ap-review-form" class="review-form">
+            <textarea
+              id="ap-review-note"
+              rows="4"
+              placeholder="2 星期後一起檢討時，在此記下我們對 AI 買賣決定的好壞評價與下一輪調整方向..."
+            ></textarea>
+            <button type="submit" id="ap-save-review-btn" class="btn btn-primary">儲存本次雙週檢討並開啟下個 14 天週期</button>
+            <div id="ap-review-feedback" class="inline-feedback"></div>
+          </form>
+          <div class="review-list" id="ap-review-list">
+            <div class="empty-state">尚未存檔雙週檢討。兩星期後（2026-12-22）點擊上方按鈕即可永久保存本次審計報告！</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- VIEW 2: REAL-TIME MARKET & SEC SMART MONEY TERMINAL       -->
+  <!-- ========================================================= -->
+  <div id="view-terminal" class="hidden">
+    <section class="pulse-strip" aria-label="市場即時脈動">
+      <div class="pulse-summary" id="market-summary">
+        <div class="summary-metric">
+          <span class="summary-label">多空結構</span>
+          <span class="summary-value mono" id="summary-breadth">-- / --</span>
+        </div>
+        <div class="summary-metric">
+          <span class="summary-label">新聞情緒</span>
+          <span class="summary-value" id="summary-sentiment">中性觀望</span>
+        </div>
+        <div class="summary-metric">
+          <span class="summary-label">活躍預警</span>
+          <span class="summary-value mono" id="summary-alerts">0</span>
+        </div>
+      </div>
+      <div class="ticker-tape" id="ticker-tape"></div>
+    </section>
+
+    <main class="workspace">
+      <div class="primary-column">
+        <section class="panel" aria-label="追蹤清單與即時訊號">
+          <div class="panel-header">
+            <div class="panel-title-group">
+              <h2>美股即時盯盤清單</h2>
+              <span class="panel-caption" id="last-updated-text">等待首次即時掃描...</span>
+            </div>
+            <div class="terminal-header-right">
+              <select id="interval-select" class="select-control" aria-label="自動掃描間隔">
+                <option value="15">每 15 秒</option>
+                <option value="30" selected>每 30 秒</option>
+                <option value="60">每 60 秒</option>
+                <option value="300">每 5 分鐘</option>
+              </select>
+              <button id="refresh-btn" class="btn btn-secondary" type="button">立即刷新</button>
+              <form id="add-symbol-form" class="add-symbol-form">
+                <input
+                  id="add-symbol-input"
+                  type="text"
+                  placeholder="新增代號 (如 AMD, TSM)"
+                  maxlength="10"
+                  autocomplete="off"
+                  aria-label="輸入美股代號"
+                />
+                <button id="add-symbol-btn" type="submit" class="btn btn-primary">加入</button>
+              </form>
+            </div>
+          </div>
+          <div id="add-symbol-feedback" class="inline-feedback" role="status" aria-live="polite"></div>
+
+          <div class="table-wrap">
+            <table class="market-table" id="watchlist-table">
+              <thead>
+                <tr>
+                  <th>標的</th>
+                  <th class="num">現價</th>
+                  <th class="num">漲跌幅</th>
+                  <th>綜合訊號</th>
+                  <th class="num">RSI(14)</th>
+                  <th>MACD</th>
+                  <th class="num">量比</th>
+                  <th>支撐 / 壓力</th>
+                  <th>情緒</th>
+                  <th class="num">操作</th>
+                </tr>
+              </thead>
+              <tbody id="watchlist-body">
+                <tr><td colspan="10" class="loading-cell">正在向市場抓取即時報價與技術指標...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel deep-dive" aria-label="個股深度即時分析">
+          <div class="deep-header">
+            <div class="deep-identity">
+              <div class="deep-symbol-row">
+                <h2 id="detail-symbol">--</h2>
+                <span class="deep-name" id="detail-name">請選擇上方標的</span>
+                <span class="signal-badge neutral" id="detail-signal">--</span>
+              </div>
+              <div class="deep-price-row">
+                <span class="deep-price mono" id="detail-price">--</span>
+                <span class="deep-change mono" id="detail-change">--</span>
+                <span class="deep-range mono" id="detail-day-range">日區間 --</span>
+              </div>
+            </div>
+
+            <div class="chart-controls">
+              <div class="range-switcher" id="range-switcher" role="group" aria-label="圖表週期">
+                <button type="button" data-range="1d">1D</button>
+                <button type="button" data-range="5d">5D</button>
+                <button type="button" data-range="1mo">1M</button>
+                <button type="button" data-range="3mo" class="active">3M</button>
+                <button type="button" data-range="6mo">6M</button>
+                <button type="button" data-range="1y">1Y</button>
+              </div>
+              <div class="overlay-toggles" aria-label="技術線疊加">
+                <label class="toggle-chip"><input type="checkbox" id="toggle-sma" checked /> 均線</label>
+                <label class="toggle-chip"><input type="checkbox" id="toggle-bb" checked /> 布林</label>
+                <label class="toggle-chip"><input type="checkbox" id="toggle-sr" checked /> 支撐壓力</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="charts-stack">
+            <div id="price-chart" class="chart-canvas main-chart"></div>
+            <div class="subchart-label">
+              <span>RSI(14) 動能指標</span>
+              <span class="mono" id="rsi-chart-readout">--</span>
+            </div>
+            <div id="rsi-chart" class="chart-canvas rsi-chart"></div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-block">
+              <div class="block-header">
+                <h3>技術訊號解讀</h3>
+                <span class="mono score-readout" id="detail-tech-score">評分 --/100</span>
+              </div>
+              <div class="kv-grid" id="detail-tech-kv"></div>
+              <ul class="reason-list" id="detail-reasons"></ul>
+            </div>
+
+            <div class="analysis-block">
+              <div class="block-header">
+                <h3>支撐 / 壓力與突破位</h3>
+                <span class="sr-status-tag" id="detail-sr-status">--</span>
+              </div>
+              <div class="sr-ladder" id="detail-sr-ladder"></div>
+            </div>
+
+            <div class="analysis-block full-width">
+              <div class="block-header">
+                <h3>基本面與估值摘要</h3>
+                <span class="sector-tag" id="detail-sector">--</span>
+              </div>
+              <div class="fundamentals-grid" id="detail-fundamentals"></div>
+              <div class="week52-bar-wrap" id="detail-week52-wrap"></div>
+            </div>
+
+            <div class="analysis-block full-width" id="smart-money-section">
+              <div class="block-header">
+                <h3>聰明錢追蹤（SEC Form 4 內部人 &amp; 13F 機構持股）</h3>
+                <div class="sm-header-right">
+                  <div class="sm-tabs" id="sm-tabs" role="tablist" aria-label="聰明錢分頁">
+                    <button type="button" data-sm-tab="form4" class="active">Form 4 內部人交易</button>
+                    <button type="button" data-sm-tab="13f">13F 機構持股變動</button>
+                  </div>
+                  <a id="sm-edgar-link" class="sm-edgar-link" href="https://www.sec.gov/edgar/searchedgar/companysearch" target="_blank" rel="noopener noreferrer">SEC EDGAR 原檔 ↗</a>
+                </div>
+              </div>
+              <div class="sm-summary-grid" id="sm-summary-grid"></div>
+              <div class="sm-table-wrap" id="sm-table-wrap">
+                <div class="empty-state">正在向 SEC 與機構資料庫抓取 Form 4 / 13F 明細...</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="side-column">
+        <section class="panel side-panel" aria-label="即時異動與突破預警">
+          <div class="panel-header compact">
+            <h2>即時異動預警</h2>
+            <div class="mini-filter" id="alert-filter">
+              <button type="button" data-filter="all" class="active">全部</button>
+              <button type="button" data-filter="high">高優先</button>
+              <button type="button" data-filter="selected">目前標的</button>
+            </div>
+          </div>
+          <div class="feed-list" id="alerts-feed">
+            <div class="empty-state">持續監控中，觸發異動或突破時將即時顯示。</div>
+          </div>
+        </section>
+
+        <section class="panel side-panel" aria-label="全市場 SEC Form 4 內部人最新申報">
+          <div class="panel-header compact">
+            <h2>Form 4 內部人最新申報</h2>
+            <span class="panel-caption">追蹤清單彙整</span>
+          </div>
+          <div class="feed-list sm-feed-list" id="smart-money-feed">
+            <div class="empty-state">正在彙整追蹤清單的 SEC Form 4 內部人申報...</div>
+          </div>
+        </section>
+
+        <section class="panel side-panel" aria-label="即時財經新聞與情緒分析">
+          <div class="panel-header compact">
+            <h2>財經新聞與情緒</h2>
+            <div class="mini-filter" id="news-filter">
+              <button type="button" data-filter="all" class="active">全市場</button>
+              <button type="button" data-filter="selected">目前標的</button>
+            </div>
+          </div>
+          <div class="feed-list news-list" id="news-feed">
+            <div class="empty-state">正在載入即時市場新聞...</div>
+          </div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Hidden legacy counters retained safely -->
+  <span id="sse-status" class="hidden"></span>
+  <span id="scan-count" class="hidden"></span>
+  <span id="next-scan-countdown" class="hidden"></span>
+
+  <!-- Settings Modal -->
+  <div id="settings-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="settings-title">24/7 自動推播與預警設定</h2>
+        <button id="close-modal-btn" class="icon-btn" type="button" aria-label="關閉">✕</button>
+      </div>
+      <form id="settings-form" class="modal-body">
+        <label class="field">
+          <span>Webhook 通知網址（Discord / Slack）</span>
+          <input id="cfg-webhook" type="url" placeholder="https://discord.com/api/webhooks/..." />
+          <small>綁定後，AI 每執行買賣決定以及 2 星期檢討日到達時，都會自動推送通知給你！</small>
+        </label>
+        <label class="field">
+          <span>盤中價格異動預警門檻（%）</span>
+          <input id="cfg-threshold" type="number" min="0.5" max="20" step="0.5" value="2.0" />
+        </label>
+        <label class="field">
+          <span>終端行情刷新間隔（秒）</span>
+          <input id="cfg-interval" type="number" min="10" max="600" step="5" value="30" />
+        </label>
+        <div class="modal-actions">
+          <button id="cancel-modal-btn" type="button" class="btn btn-ghost">取消</button>
+          <button type="submit" class="btn btn-primary">儲存設定</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./app.js?v=5"></script>
+</body>
+</html>
