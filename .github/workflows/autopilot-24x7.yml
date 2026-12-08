@@ -34,10 +34,10 @@ jobs:
 
       - name: Run Autonomous News Reading & Trading Cycle
         env:
-          PUBLIC_APP_URL: "https://bltsps79-cyber.github.io/stock-pulse-autopilot"
+          PUBLIC_APP_URL: "https://stephen0002-stock-pulse-autopilot.static.hf.space"
         run: python3 scripts/run_cloud_cycle.py
 
-      - name: Commit updated holdings, actions & live news to GitHub Pages
+      - name: Commit updated holdings, actions & live news
         run: |
           git config user.name "Stock Pulse AI Autopilot"
           git config user.email "autopilot@stockpulse.local"
