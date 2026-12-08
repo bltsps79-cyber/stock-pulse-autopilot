@@ -1,0 +1,61 @@
+name: 24/7 Autonomous AI Trading & News Engine
+
+on:
+  schedule:
+    # Run every 15 minutes, 24/7, reading live news & executing autonomous BUY/SELL actions
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: autopilot-cycle
+  cancel-in-progress: false
+
+jobs:
+  run-autopilot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Autonomous News Reading & Trading Cycle
+        env:
+          PUBLIC_APP_URL: "https://bltsps79-cyber.github.io/stock-pulse-autopilot"
+        run: python3 scripts/run_cloud_cycle.py
+
+      - name: Commit updated holdings, actions & live news to GitHub Pages
+        run: |
+          git config user.name "Stock Pulse AI Autopilot"
+          git config user.email "autopilot@stockpulse.local"
+          git add -f data/autopilot.db docs/
+          if ! git diff --cached --quiet; then
+            git commit -m "🤖 Autopilot 24/7 cycle update ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Auto-open Day-14 Bi-Weekly Review Reminder Issue (emails repo owner)
+        if: hashFiles('docs/data/review_due.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="⏰ 2 星期檢討報告：Stock Pulse AI 操盤 Action 好與壞總結"
+          EXISTING=$(gh issue list --state open --search "$TITLE in:title" --json number --jq 'length')
+          if [ "$EXISTING" = "0" ]; then
+            gh issue create --title "$TITLE" --body-file docs/data/review_due.md
+          fi
