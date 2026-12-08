@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: stock-pulse-autopilot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.0"
+      - key: SCAN_INTERVAL_SECONDS
+        value: "30"
+      - key: AUTOPILOT_INTERVAL_SECONDS
+        value: "180"
