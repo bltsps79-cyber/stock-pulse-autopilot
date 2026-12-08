@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stock Pulse Autopilot//Bi-Weekly Review//ZH
+BEGIN:VEVENT
+UID:stock-pulse-review-20261222@stockpulse
+DTSTAMP:20261208T174454Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261222
+SUMMARY:Stock Pulse 雙週 AI 操盤檢討（檢視 10 套方案與 Action 好壞）
+DESCRIPTION:回到 Stock Pulse 檢討 10 套 AI 自主操盤方案過去 2 星期的持倉與每筆 BUY/SELL Action 好壞表現。\n網址：https://bltsps79-cyber.github.io/stock-pulse-autopilot
+BEGIN:VALARM
+TRIGGER:-PT0M
+ACTION:DISPLAY
+DESCRIPTION:2 星期檢討時間到！打開 Stock Pulse 檢討 AI 的買賣決定。
+END:VALARM
+END:VEVENT
+END:VCALENDAR
