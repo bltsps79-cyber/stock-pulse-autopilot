@@ -4,10 +4,10 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 17.0,
-    "cycle_count": 20,
-    "last_cycle_at": "2026-12-09T10:27:55.120328+00:00",
-    "last_cycle_ms": 1485,
+    "uptime_hours": 18.6,
+    "cycle_count": 21,
+    "last_cycle_at": "2026-12-09T12:03:19.756261+00:00",
+    "last_cycle_ms": 28323,
     "interval_sec": 180,
     "news_read_total": 388,
     "total_actions": 87,
@@ -15,7 +15,7 @@
     "session": {
       "code": "pre",
       "label": "美股盤前交易",
-      "et_time": "2026-12-09 05:27:55 ET"
+      "et_time": "2026-12-09 07:03:19 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -23,7 +23,7 @@
     "review_due_date": "2026-12-22",
     "review_due_at": "2026-12-22T17:28:22.403075+00:00",
     "days_left": 13,
-    "hours_left": 7,
+    "hours_left": 5,
     "is_review_due": false,
     "completed_reviews": 0
   },
