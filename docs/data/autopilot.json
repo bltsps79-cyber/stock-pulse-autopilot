@@ -4,18 +4,18 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 103.7,
-    "cycle_count": 82,
-    "last_cycle_at": "2026-12-13T01:11:43.148393+00:00",
-    "last_cycle_ms": 1663,
+    "uptime_hours": 105.5,
+    "cycle_count": 83,
+    "last_cycle_at": "2026-12-13T02:55:54.058256+00:00",
+    "last_cycle_ms": 2075,
     "interval_sec": 180,
-    "news_read_total": 2397,
+    "news_read_total": 2404,
     "total_actions": 250,
     "dynamic_actions": 250,
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-12 20:11:43 ET"
+      "et_time": "2026-12-12 21:55:54 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -23,7 +23,7 @@
     "review_due_date": "2026-12-22",
     "review_due_at": "2026-12-22T17:28:22.403075+00:00",
     "days_left": 9,
-    "hours_left": 16,
+    "hours_left": 14,
     "is_review_due": false,
     "completed_reviews": 0
   },
@@ -4281,6 +4281,108 @@
   ],
   "news_log": [
     {
+      "key": "NVDA:dan ives says jensen huang's time at nvidia may be running out",
+      "symbol": "NVDA",
+      "title": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-jensen-huangs-020300923.html",
+      "published_at": "2026-12-13T02:03:00+00:00",
+      "read_at": "2026-12-13T02:55:54.057015+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "AVGO:what is broadcom (avgo) really building with its new ai chip partnership?",
+      "symbol": "AVGO",
+      "title": "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-really-building-ai-011011585.html",
+      "published_at": "2026-12-13T01:10:11+00:00",
+      "read_at": "2026-12-13T02:55:54.055970+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [
+        "重大商業合作"
+      ],
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:bitcoin's bear market could bottom between $18,930 and $31,550 if history repeats",
+      "symbol": "NVDA",
+      "title": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoins-bear-market-could-bottom-010543031.html",
+      "published_at": "2026-12-13T01:05:43+00:00",
+      "read_at": "2026-12-13T02:55:54.057027+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:musk: ai has been in “recursive self-improvement for a while.” that keeps nvidia’s biggest customers spending",
+      "symbol": "NVDA",
+      "title": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/technology/ai/articles/musk-ai-recursive-self-improvement-005030285.html",
+      "published_at": "2026-12-13T00:50:30+00:00",
+      "read_at": "2026-12-13T02:55:54.057046+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "VRT:3 us ai infrastructure stocks built for higher rates",
+      "symbol": "VRT",
+      "title": "3 US AI Infrastructure Stocks Built for Higher Rates",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-231306934.html",
+      "published_at": "2026-12-12T23:13:06+00:00",
+      "read_at": "2026-12-13T02:55:54.057416+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "LLY:warren buffett's 27-year-old investing rule could change how you view eli lilly and novo nordisk",
+      "symbol": "LLY",
+      "title": "Warren Buffett's 27-Year-Old Investing Rule Could Change How You View Eli Lilly and Novo Nordisk",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-27-old-investing-153502917.html",
+      "published_at": "2026-12-12T15:35:02+00:00",
+      "read_at": "2026-12-13T02:55:54.056605+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "CRWD:cybersecurity stocks are rallying, but here’s why jim cramer isn’t chasing",
+      "symbol": "CRWD",
+      "title": "Cybersecurity Stocks Are Rallying, but Here’s Why Jim Cramer Isn’t Chasing",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rallying-why-jim-130332239.html",
+      "published_at": "2026-12-12T13:03:32+00:00",
+      "read_at": "2026-12-13T02:55:54.056331+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [
+        "資金大舉回流"
+      ],
+      "triggered_action": null
+    },
+    {
       "key": "NVDA:how much enterprise products stock would it take to become a millionaire?",
       "symbol": "NVDA",
       "title": "How Much Enterprise Products Stock Would It Take to Become a Millionaire?",
@@ -5312,110 +5414,6 @@
       "impact": "中性資訊",
       "impact_code": "neutral",
       "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "MRVL:barclays’ $300 target says credo’s 71% selloff went too far",
-      "symbol": "MRVL",
-      "title": "Barclays’ $300 Target Says Credo’s 71% Selloff Went Too Far",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/barclays-300-target-says-credo-155108617.html",
-      "published_at": "2026-12-12T15:51:08+00:00",
-      "read_at": "2026-12-12T18:35:06.599043+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "ETN:eaton (etn) stock may be near fair value after the pullback",
-      "symbol": "ETN",
-      "title": "Eaton (ETN) Stock May Be Near Fair Value After The Pullback",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/eaton-etn-stock-may-near-061657367.html",
-      "published_at": "2026-12-12T06:16:57+00:00",
-      "read_at": "2026-12-12T18:35:06.598434+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "GE:did engine demand just shift ge stock's investment narrative?",
-      "symbol": "GE",
-      "title": "Did Engine Demand Just Shift GE Stock's Investment Narrative?",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/did-engine-demand-just-shift-220956415.html",
-      "published_at": "2026-12-11T22:09:56+00:00",
-      "read_at": "2026-12-12T18:35:06.598535+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "QQQ:exchange-traded funds higher as us equities advance after midday",
-      "symbol": "QQQ",
-      "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181454732.html",
-      "published_at": "2026-12-11T18:14:54+00:00",
-      "read_at": "2026-12-12T18:35:06.599292+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "AVGO:broadcom's ai sales just surged 245%, yet the stock is still down over 30%. here's the exact price i'd pay to buy it for 2027.",
-      "symbol": "AVGO",
-      "title": "Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcoms-ai-sales-just-surged-172002088.html",
-      "published_at": "2026-12-12T17:20:02+00:00",
-      "read_at": "2026-12-12T17:42:38.263986+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "強勢上攻"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:ionq is up 50% since nov. 20. is this end-of-year quantum rally a sign for 2027?",
-      "symbol": "NVDA",
-      "title": "IonQ Is Up 50% Since Nov. 20. Is This End-of-Year Quantum Rally a Sign for 2027?",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-50-since-nov-20-172002267.html",
-      "published_at": "2026-12-12T17:20:02+00:00",
-      "read_at": "2026-12-12T17:42:38.264749+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "資金大舉回流"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:broadcom's ai sales just surged 245%, yet the stock is still down over 30%. here's the exact price i'd pay to buy it for 2027.",
-      "symbol": "NVDA",
-      "title": "Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcoms-ai-sales-just-surged-172002088.html",
-      "published_at": "2026-12-12T17:20:02+00:00",
-      "read_at": "2026-12-12T17:42:38.264763+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "強勢上攻"
-      ],
       "triggered_action": null
     }
   ],
