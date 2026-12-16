@@ -4,18 +4,18 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 179.1,
-    "cycle_count": 135,
-    "last_cycle_at": "2026-12-16T04:32:39.569973+00:00",
-    "last_cycle_ms": 2156,
+    "uptime_hours": 179.9,
+    "cycle_count": 136,
+    "last_cycle_at": "2026-12-16T05:21:01.269884+00:00",
+    "last_cycle_ms": 2424,
     "interval_sec": 180,
-    "news_read_total": 3839,
+    "news_read_total": 3842,
     "total_actions": 250,
     "dynamic_actions": 250,
     "session": {
       "code": "closed",
       "label": "美股休市",
-      "et_time": "2026-12-15 23:32:39 ET"
+      "et_time": "2026-12-16 00:21:01 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -47,9 +47,9 @@
   },
   "audit": {
     "evaluated_count": 250,
-    "good_count": 100,
+    "good_count": 99,
     "bad_count": 97,
-    "win_rate_pct": 50.8,
+    "win_rate_pct": 50.5,
     "best_actions": [
       {
         "id": "ACT-S08-NVDA-607984",
@@ -1438,15 +1438,15 @@
       ],
       "equity": 99855.72,
       "initial_capital": 100000.0,
-      "cash": 6975.4,
-      "cash_pct": 7.0,
-      "invested_value": 92880.32,
+      "cash": 8839.3,
+      "cash_pct": 8.9,
+      "invested_value": 91016.42,
       "total_pnl": -144.28,
       "total_return_pct": -0.14,
       "alpha_vs_spy_pct": 4.48,
-      "unrealized_pnl": 580.94,
-      "realized_pnl": -720.04,
-      "action_count": 63,
+      "unrealized_pnl": 697.88,
+      "realized_pnl": -836.98,
+      "action_count": 64,
       "positions": [
         {
           "symbol": "AVGO",
@@ -1509,21 +1509,6 @@
           "weight_pct": 7.6
         },
         {
-          "symbol": "NVDA",
-          "shares": 52.1137,
-          "avg_cost": 126.7,
-          "current_price": 119.22,
-          "market_value": 6213.0,
-          "unrealized_pnl": -389.81,
-          "unrealized_pnl_pct": -5.9,
-          "day_change_pct": -6.52,
-          "tech_signal": "警戒偏空",
-          "tech_score": 17,
-          "rsi14": 31.1,
-          "reason": "RSI 31.4 接近超賣區，預估 PE 7.8x、目標價空間 +82.2%",
-          "weight_pct": 6.2
-        },
-        {
           "symbol": "NFLX",
           "shares": 90.3405,
           "avg_cost": 60.19,
@@ -1537,6 +1522,21 @@
           "rsi14": 44.0,
           "reason": "近 1 年回檔 -39%，預估 PE 15.7x、目標價空間 +43.2%",
           "weight_pct": 5.3
+        },
+        {
+          "symbol": "NVDA",
+          "shares": 36.4796,
+          "avg_cost": 126.7,
+          "current_price": 119.22,
+          "market_value": 4349.1,
+          "unrealized_pnl": -272.87,
+          "unrealized_pnl_pct": -5.9,
+          "day_change_pct": -6.52,
+          "tech_signal": "警戒偏空",
+          "tech_score": 17,
+          "rsi14": 31.1,
+          "reason": "RSI 31.4 接近超賣區，預估 PE 7.8x、目標價空間 +82.2%",
+          "weight_pct": 4.4
         }
       ],
       "backtest": {
@@ -1878,6 +1878,26 @@
     }
   ],
   "actions": [
+    {
+      "id": "ACT-S08-NVDA-461269",
+      "timestamp": "2026-12-16T05:21:01.269784+00:00",
+      "strategy_id": "S08",
+      "strategy_name": "方案 08｜高折價超跌反彈逆向佈局",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "trigger_type": "即時利空新聞避險",
+      "shares": 15.6341,
+      "price": 119.22,
+      "amount": 1863.9,
+      "reason": "AI 讀到即時利空新聞（股價急挫，情緒 -100），搭配股價變動 -6.52% / 跌破 S2 支撐，主動減碼 30% 降低下檔風險。",
+      "news_headline": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
+      "realized_pnl": -116.94,
+      "current_price": 119.22,
+      "post_move_pct": 0.0,
+      "decision_edge_pct": -0.0,
+      "verdict": "觀察中",
+      "verdict_code": "neutral"
+    },
     {
       "id": "ACT-S05-GE-559569",
       "timestamp": "2026-12-16T04:32:39.569756+00:00",
@@ -4257,29 +4277,53 @@
       "decision_edge_pct": 2.74,
       "verdict": "好決策 ✓",
       "verdict_code": "good"
-    },
-    {
-      "id": "ACT-S02-CEG-3290",
-      "timestamp": "2026-12-14T17:56:43.290394+00:00",
-      "strategy_id": "S02",
-      "strategy_name": "方案 02｜SEC 13F 機構共識重倉追蹤",
-      "symbol": "CEG",
-      "side": "BUY",
-      "trigger_type": "即時利多新聞加碼",
-      "shares": 19.9222,
-      "price": 238.06,
-      "amount": 4742.68,
-      "reason": "AI 讀到即時利多新聞（正面情緒，情緒 +100），且技術評分 17（突破 R1 壓力位），動用戰術現金加碼 $4,743。",
-      "news_headline": "How Will CEG's Capital Allocation Strategy Support Long-Term Growth?",
-      "realized_pnl": null,
-      "current_price": 242.28,
-      "post_move_pct": 1.77,
-      "decision_edge_pct": 1.77,
-      "verdict": "好決策 ✓",
-      "verdict_code": "good"
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:bank of america aggressively revamps nvidia stock target for 2027",
+      "symbol": "NVDA",
+      "title": "Bank of America aggressively revamps Nvidia stock target for 2027",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-aggressively-revamps-nvidia-050300147.html",
+      "published_at": "2026-12-16T05:03:00+00:00",
+      "read_at": "2026-12-16T05:21:01.269145+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:dow, s&p 500, nasdaq futures climb overnight after steep market loss on oil plunge — spy, nvda, qqq, ant in focus",
+      "symbol": "NVDA",
+      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
+      "publisher": "Stocktwits",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-045025457.html",
+      "published_at": "2026-12-16T04:50:25+00:00",
+      "read_at": "2026-12-16T05:21:01.269165+00:00",
+      "score": -100,
+      "impact": "利空風險",
+      "impact_code": "bearish",
+      "catalysts": [
+        "股價急挫"
+      ],
+      "triggered_action": "S08 SELL NVDA"
+    },
+    {
+      "key": "NVDA:nvidia stock: hold your breath and sell. the stock could drop to $100.",
+      "symbol": "NVDA",
+      "title": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
+      "publisher": "Barrons.com",
+      "link": "https://finance.yahoo.com/m/4ab5ffdd-02e4-3c8f-b4ff-3aeb2c98834d/nvidia-stock%3A-hold-your.html",
+      "published_at": "2026-12-16T04:30:00+00:00",
+      "read_at": "2026-12-16T05:21:01.269173+00:00",
+      "score": -100,
+      "impact": "利空風險",
+      "impact_code": "bearish",
+      "catalysts": [],
+      "triggered_action": null
+    },
     {
       "key": "NVDA:nvidia freeze hands china's ai chip market to huawei, local rivals",
       "symbol": "NVDA",
@@ -5366,48 +5410,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html",
       "published_at": "2026-12-15T22:38:17+00:00",
       "read_at": "2026-12-15T23:02:46.878667+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "MU:stock market today, dec. 15: oracle's gains aren't enough to overcome sticky inflation data",
-      "symbol": "MU",
-      "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html",
-      "published_at": "2026-12-15T22:38:17+00:00",
-      "read_at": "2026-12-15T23:02:46.879232+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:stock market today, dec. 15: oracle's gains aren't enough to overcome sticky inflation data",
-      "symbol": "NVDA",
-      "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html",
-      "published_at": "2026-12-15T22:38:17+00:00",
-      "read_at": "2026-12-15T23:02:46.879334+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "MU:this value etf owns about 50 stocks in roughly equal slices. none is more than 2.5% of the fund",
-      "symbol": "MU",
-      "title": "This Value ETF Owns About 50 Stocks in Roughly Equal Slices. None Is More Than 2.5% of the Fund",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/value-etf-owns-50-stocks-223345734.html",
-      "published_at": "2026-12-15T22:33:45+00:00",
-      "read_at": "2026-12-15T23:02:46.879242+00:00",
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
