@@ -4,18 +4,18 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 230.7,
-    "cycle_count": 206,
-    "last_cycle_at": "2026-12-18T08:09:18.315233+00:00",
-    "last_cycle_ms": 2576,
+    "uptime_hours": 231.5,
+    "cycle_count": 207,
+    "last_cycle_at": "2026-12-18T08:55:39.023630+00:00",
+    "last_cycle_ms": 1905,
     "interval_sec": 180,
-    "news_read_total": 5555,
+    "news_read_total": 5564,
     "total_actions": 250,
     "dynamic_actions": 250,
     "session": {
       "code": "closed",
       "label": "美股休市",
-      "et_time": "2026-12-18 03:09:18 ET"
+      "et_time": "2026-12-18 03:55:39 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -23,14 +23,14 @@
     "review_due_date": "2026-12-22",
     "review_due_at": "2026-12-22T17:28:22.403075+00:00",
     "days_left": 4,
-    "hours_left": 9,
+    "hours_left": 8,
     "is_review_due": false,
     "completed_reviews": 0
   },
   "overview": {
     "total_initial_capital": 1000000.0,
-    "total_equity": 1039978.26,
-    "total_pnl": 39978.26,
+    "total_equity": 1039978.27,
+    "total_pnl": 39978.27,
     "total_return_pct": 4.0,
     "spy_return_pct": -0.38,
     "qqq_return_pct": 3.2,
@@ -48,8 +48,8 @@
   "audit": {
     "evaluated_count": 250,
     "good_count": 149,
-    "bad_count": 74,
-    "win_rate_pct": 66.8,
+    "bad_count": 73,
+    "win_rate_pct": 67.1,
     "best_actions": [
       {
         "id": "ACT-S01-MRVL-913166",
@@ -944,17 +944,17 @@
           "reason": "國防軍工低相關性對沖部位，技術評分 83 且 13F 7+/2-"
         }
       ],
-      "equity": 96889.82,
+      "equity": 96889.83,
       "initial_capital": 100000.0,
-      "cash": 19846.37,
-      "cash_pct": 20.5,
-      "invested_value": 77043.45,
-      "total_pnl": -3110.18,
+      "cash": 15001.88,
+      "cash_pct": 15.5,
+      "invested_value": 81887.95,
+      "total_pnl": -3110.17,
       "total_return_pct": -3.11,
       "alpha_vs_spy_pct": -2.73,
-      "unrealized_pnl": -54.98,
+      "unrealized_pnl": -54.94,
       "realized_pnl": -3054.64,
-      "action_count": 71,
+      "action_count": 72,
       "positions": [
         {
           "symbol": "BRK-B",
@@ -972,6 +972,21 @@
           "weight_pct": 28.5
         },
         {
+          "symbol": "COST",
+          "shares": 22.0613,
+          "avg_cost": 1017.69,
+          "current_price": 1019.7,
+          "market_value": 22495.91,
+          "unrealized_pnl": 44.35,
+          "unrealized_pnl_pct": 0.2,
+          "day_change_pct": 0.61,
+          "tech_signal": "偏空",
+          "tech_score": 37,
+          "rsi14": 36.0,
+          "reason": "會員制零售絕對護城河，13F 7+/2-，3 年 CAGR 21% 且低波動",
+          "weight_pct": 23.2
+        },
+        {
           "symbol": "JPM",
           "shares": 67.8375,
           "avg_cost": 298.16,
@@ -985,21 +1000,6 @@
           "rsi14": 37.2,
           "reason": "美國銀行業龍頭，預估 PE 12.1x、殖利率與資本充足率兼具",
           "weight_pct": 21.1
-        },
-        {
-          "symbol": "COST",
-          "shares": 17.3104,
-          "avg_cost": 1017.14,
-          "current_price": 1019.7,
-          "market_value": 17651.41,
-          "unrealized_pnl": 44.31,
-          "unrealized_pnl_pct": 0.25,
-          "day_change_pct": 0.61,
-          "tech_signal": "偏空",
-          "tech_score": 37,
-          "rsi14": 36.0,
-          "reason": "會員制零售絕對護城河，13F 7+/2-，3 年 CAGR 21% 且低波動",
-          "weight_pct": 18.2
         },
         {
           "symbol": "GE",
@@ -1878,6 +1878,26 @@
     }
   ],
   "actions": [
+    {
+      "id": "ACT-S05-COST-139023",
+      "timestamp": "2026-12-18T08:55:39.023418+00:00",
+      "strategy_id": "S05",
+      "strategy_name": "方案 05｜低回撤穩健 20%+ 複利核心",
+      "symbol": "COST",
+      "side": "BUY",
+      "trigger_type": "超跌低接加碼",
+      "shares": 4.7509,
+      "price": 1019.7,
+      "amount": 4844.49,
+      "reason": "RSI(14) 降至 36.0 進入低檔超賣區且 13F 機構籌碼未轉空，執行左側分批加碼 $4,844 攤平成本。",
+      "news_headline": null,
+      "realized_pnl": null,
+      "current_price": 1019.7,
+      "post_move_pct": 0.0,
+      "decision_edge_pct": 0.0,
+      "verdict": "觀察中",
+      "verdict_code": "neutral"
+    },
     {
       "id": "ACT-S09-GS-334368",
       "timestamp": "2026-12-18T07:02:14.368088+00:00",
@@ -4257,29 +4277,139 @@
       "decision_edge_pct": 5.27,
       "verdict": "好決策 ✓",
       "verdict_code": "good"
-    },
-    {
-      "id": "ACT-S01-NVDA-35403",
-      "timestamp": "2026-12-16T01:37:15.403122+00:00",
-      "strategy_id": "S01",
-      "strategy_name": "方案 01｜AI 算力與記憶體週期突擊",
-      "symbol": "NVDA",
-      "side": "SELL",
-      "trigger_type": "即時利空新聞避險",
-      "shares": 45.9727,
-      "price": 119.22,
-      "amount": 5480.87,
-      "reason": "AI 讀到即時利空新聞（負面情緒，情緒 -100），搭配股價變動 -6.52% / 跌破 S2 支撐，主動減碼 30% 降低下檔風險。",
-      "news_headline": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
-      "realized_pnl": -217.91,
-      "current_price": 137.77,
-      "post_move_pct": 15.56,
-      "decision_edge_pct": -15.56,
-      "verdict": "待檢討 ✗",
-      "verdict_code": "bad"
     }
   ],
   "news_log": [
+    {
+      "key": "AVGO:broadcom ceo hock tan just delivered terrible news for nvidia stock investors",
+      "symbol": "AVGO",
+      "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-ceo-hock-tan-just-082001515.html",
+      "published_at": "2026-12-18T08:20:01+00:00",
+      "read_at": "2026-12-18T08:55:39.021268+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:broadcom ceo hock tan just delivered terrible news for nvidia stock investors",
+      "symbol": "NVDA",
+      "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-ceo-hock-tan-just-082001515.html",
+      "published_at": "2026-12-18T08:20:01+00:00",
+      "read_at": "2026-12-18T08:55:39.022552+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "GOOGL:mizuho sees 18% downside in the trade desk. is the bad news already priced in?",
+      "symbol": "GOOGL",
+      "title": "Mizuho Sees 18% Downside in The Trade Desk. Is the Bad News Already Priced In?",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-sees-18-downside-trade-081557821.html",
+      "published_at": "2026-12-18T08:15:57+00:00",
+      "read_at": "2026-12-18T08:55:39.021777+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "MU:german semiconductor stocks fall after micron’s post-earnings slump",
+      "symbol": "MU",
+      "title": "German semiconductor stocks fall after Micron’s post-earnings slump",
+      "publisher": "Investing.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/german-semiconductor-stocks-fall-micron-081355704.html",
+      "published_at": "2026-12-18T08:13:55+00:00",
+      "read_at": "2026-12-18T08:55:39.022162+00:00",
+      "score": -100,
+      "impact": "利空風險",
+      "impact_code": "bearish",
+      "catalysts": [
+        "基本面轉弱"
+      ],
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:‘as serious as four heart attacks’: john kennedy warns us has lost control of nvidia chips reaching china as crypto bettors wager on nvda’s next move",
+      "symbol": "NVDA",
+      "title": "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move",
+      "publisher": "Benzinga Prediction Markets",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/serious-four-heart-attacks-john-081155305.html",
+      "published_at": "2026-12-18T08:11:55+00:00",
+      "read_at": "2026-12-18T08:55:39.022575+00:00",
+      "score": -100,
+      "impact": "利空風險",
+      "impact_code": "bearish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "GOOGL:reddit’s google risk explained as data deal enters final 120-day stage",
+      "symbol": "GOOGL",
+      "title": "Reddit’s Google risk explained as data deal enters final 120-day stage",
+      "publisher": "Investing.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-google-risk-explained-data-023239794.html",
+      "published_at": "2026-12-18T02:32:39+00:00",
+      "read_at": "2026-12-18T08:55:39.021826+00:00",
+      "score": 45,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [
+        "簽署新合約/大單"
+      ],
+      "triggered_action": null
+    },
+    {
+      "key": "VRT:nebius soars 10% as anthropic’s $17 billion chip loan talks lift neoclouds",
+      "symbol": "VRT",
+      "title": "Nebius Soars 10% as Anthropic’s $17 Billion Chip Loan Talks Lift Neoclouds",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-soars-10-anthropic-17-220400731.html",
+      "published_at": "2026-12-17T22:04:00+00:00",
+      "read_at": "2026-12-18T08:55:39.022749+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "VRT:oracle soars 7% as chip export relief revives ai trade and stargate pipeline wins approval",
+      "symbol": "VRT",
+      "title": "Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-soars-7-chip-export-200830585.html",
+      "published_at": "2026-12-17T20:08:30+00:00",
+      "read_at": "2026-12-18T08:55:39.022763+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "VST:grandma’s “safe” utility stocks became ai rocket ships. now they’re falling like them, too",
+      "symbol": "VST",
+      "title": "Grandma’s “Safe” Utility Stocks Became AI Rocket Ships. Now They’re Falling Like Them, Too",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/grandma-safe-utility-stocks-became-200355621.html",
+      "published_at": "2026-12-17T20:03:55+00:00",
+      "read_at": "2026-12-18T08:55:39.022802+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
     {
       "key": "AMZN:prediction: the next phase of the ai boom will produce a new set of winners. here's what i'd buy now.",
       "symbol": "AMZN",
@@ -5317,142 +5447,6 @@
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "GOOGL:reddit’s google risk explained as data deal enters final 120-day stage",
-      "symbol": "GOOGL",
-      "title": "Reddit’s Google risk explained as data deal enters final 120-day stage",
-      "publisher": "Investing.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-google-risk-explained-data-023239794.html",
-      "published_at": "2026-12-18T02:32:39+00:00",
-      "read_at": "2026-12-18T03:10:21.263538+00:00",
-      "score": 45,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "簽署新合約/大單"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "AMD:tom lee says wall street’s buyer strike is ‘largely over’ as chip stocks post best 2-day rally in 24 years — warns against playing defense",
-      "symbol": "AMD",
-      "title": "Tom Lee Says Wall Street’s Buyer Strike Is ‘Largely Over’ As Chip Stocks Post Best 2-Day Rally In 24 Years — Warns Against Playing Defense",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-says-wall-street-023103847.html",
-      "published_at": "2026-12-18T02:31:03+00:00",
-      "read_at": "2026-12-18T03:10:21.263198+00:00",
-      "score": 45,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "資金大舉回流"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "GOOGL:reddit shares slip as google deal enters final 120-day period, renewal unclear",
-      "symbol": "GOOGL",
-      "title": "Reddit shares slip as Google deal enters final 120-day period, renewal unclear",
-      "publisher": "Investing.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-shares-slip-google-deal-022901059.html",
-      "published_at": "2026-12-18T02:29:01+00:00",
-      "read_at": "2026-12-18T03:10:21.263549+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "簽署新合約/大單"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "UBER:history of uber: company timeline, facts & milestones",
-      "symbol": "UBER",
-      "title": "History of Uber: Company timeline, facts & milestones",
-      "publisher": "TheStreet",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/history-uber-company-timeline-facts-022327184.html",
-      "published_at": "2026-12-18T02:23:27+00:00",
-      "read_at": "2026-12-18T03:10:21.264837+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "GOOGL:prediction: 2027 will be tesla robotaxi's breakout year -- here's why",
-      "symbol": "GOOGL",
-      "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-2027-tesla-robotaxis-breakout-022002645.html",
-      "published_at": "2026-12-18T02:20:02+00:00",
-      "read_at": "2026-12-18T03:10:21.263559+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "技術面突破"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "UBER:prediction: 2027 will be tesla robotaxi's breakout year -- here's why",
-      "symbol": "UBER",
-      "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-2027-tesla-robotaxis-breakout-022002645.html",
-      "published_at": "2026-12-18T02:20:02+00:00",
-      "read_at": "2026-12-18T03:10:21.264852+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "技術面突破"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "AMZN:amazon-directed delivery act ok’d in nyc; rocky implementation road",
-      "symbol": "AMZN",
-      "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
-      "publisher": "FreightWaves",
-      "link": "https://finance.yahoo.com/small-business/articles/amazon-directed-delivery-act-ok-021931195.html",
-      "published_at": "2026-12-18T02:19:31+00:00",
-      "read_at": "2026-12-18T03:10:21.263100+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "JPM:jpmorgan revamps s&p 500 target for 2027 in a rare flip",
-      "symbol": "JPM",
-      "title": "JPMorgan revamps S&P 500 target for 2027 in a rare flip",
-      "publisher": "TheStreet",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-revamps-p-500-target-021700138.html",
-      "published_at": "2026-12-18T02:17:00+00:00",
-      "read_at": "2026-12-18T03:10:21.263656+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "META:hedge fund manager mark yusko calls bitcoin “screaming buy zone”",
-      "symbol": "META",
-      "title": "Hedge Fund Manager Mark Yusko Calls Bitcoin “Screaming Buy Zone”",
-      "publisher": "BeInCrypto",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/hedge-fund-manager-mark-yusko-020000322.html",
-      "published_at": "2026-12-18T02:00:00+00:00",
-      "read_at": "2026-12-18T03:10:21.264045+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
       "catalysts": [],
       "triggered_action": null
     }
