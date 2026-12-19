@@ -4,18 +4,18 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 254.7,
-    "cycle_count": 241,
-    "last_cycle_at": "2026-12-19T08:09:21.771500+00:00",
-    "last_cycle_ms": 1816,
+    "uptime_hours": 255.3,
+    "cycle_count": 242,
+    "last_cycle_at": "2026-12-19T08:45:18.612409+00:00",
+    "last_cycle_ms": 2017,
     "interval_sec": 180,
-    "news_read_total": 6340,
+    "news_read_total": 6342,
     "total_actions": 250,
     "dynamic_actions": 250,
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-19 03:09:21 ET"
+      "et_time": "2026-12-19 03:45:18 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -23,7 +23,7 @@
     "review_due_date": "2026-12-22",
     "review_due_at": "2026-12-22T17:28:22.403075+00:00",
     "days_left": 3,
-    "hours_left": 9,
+    "hours_left": 8,
     "is_review_due": false,
     "completed_reviews": 0
   },
@@ -4281,6 +4281,34 @@
   ],
   "news_log": [
     {
+      "key": "TSM:nvidia’s pricing power is “shrinking before our eyes,” investors expect. amd and broadcom get the opening",
+      "symbol": "TSM",
+      "title": "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-pricing-power-shrinking-eyes-215022457.html",
+      "published_at": "2026-12-18T21:50:22+00:00",
+      "read_at": "2026-12-19T08:45:18.611543+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "NFLX:netflix keeps sliding: why argus sees 53% upside",
+      "symbol": "NFLX",
+      "title": "Netflix Keeps Sliding: Why Argus Sees 53% Upside",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-keeps-sliding-why-argus-162137750.html",
+      "published_at": "2026-12-18T16:21:37+00:00",
+      "read_at": "2026-12-19T08:45:18.611099+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
       "key": "MU:mu, sndk, other memory stocks under pressure? dan ives warns memory names face ‘guilty until proven innocent’ test",
       "symbol": "MU",
       "title": "MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test",
@@ -5390,34 +5418,6 @@
       "catalysts": [
         "資金大舉回流"
       ],
-      "triggered_action": null
-    },
-    {
-      "key": "SPY:the fed’s hammack sees “a few more” rate hikes in 2027",
-      "symbol": "SPY",
-      "title": "The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/economy/policy/articles/fed-hammack-sees-few-more-174309375.html",
-      "published_at": "2026-12-18T17:43:09+00:00",
-      "read_at": "2026-12-18T23:52:58.262473+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "ETN:is vertiv stock increasing your market risk?",
-      "symbol": "ETN",
-      "title": "Is Vertiv Stock Increasing Your Market Risk?",
-      "publisher": "Trefis",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stock-increasing-market-risk-152209230.html",
-      "published_at": "2026-12-18T15:22:09+00:00",
-      "read_at": "2026-12-18T23:52:58.262031+00:00",
-      "score": -100,
-      "impact": "利空風險",
-      "impact_code": "bearish",
-      "catalysts": [],
       "triggered_action": null
     }
   ],
