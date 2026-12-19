@@ -4,18 +4,18 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 254.0,
-    "cycle_count": 240,
-    "last_cycle_at": "2026-12-19T07:29:59.764220+00:00",
-    "last_cycle_ms": 1886,
+    "uptime_hours": 254.7,
+    "cycle_count": 241,
+    "last_cycle_at": "2026-12-19T08:09:21.771500+00:00",
+    "last_cycle_ms": 1816,
     "interval_sec": 180,
-    "news_read_total": 6335,
+    "news_read_total": 6340,
     "total_actions": 250,
     "dynamic_actions": 250,
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-19 02:29:59 ET"
+      "et_time": "2026-12-19 03:09:21 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -47,9 +47,9 @@
   },
   "audit": {
     "evaluated_count": 250,
-    "good_count": 147,
+    "good_count": 145,
     "bad_count": 84,
-    "win_rate_pct": 63.6,
+    "win_rate_pct": 63.3,
     "best_actions": [
       {
         "id": "ACT-S01-MRVL-913166",
@@ -310,15 +310,15 @@
       ],
       "equity": 112630.19,
       "initial_capital": 100000.0,
-      "cash": 2145.37,
-      "cash_pct": 1.9,
-      "invested_value": 110484.82,
+      "cash": 5279.7,
+      "cash_pct": 4.7,
+      "invested_value": 107350.49,
       "total_pnl": 12630.19,
       "total_return_pct": 12.63,
       "alpha_vs_spy_pct": 11.87,
-      "unrealized_pnl": 12548.89,
-      "realized_pnl": 80.76,
-      "action_count": 91,
+      "unrealized_pnl": 11872.15,
+      "realized_pnl": 757.24,
+      "action_count": 93,
       "positions": [
         {
           "symbol": "AVGO",
@@ -352,18 +352,18 @@
         },
         {
           "symbol": "MU",
-          "shares": 30.8133,
+          "shares": 21.5693,
           "avg_cost": 733.19,
           "current_price": 806.37,
-          "market_value": 24846.92,
-          "unrealized_pnl": 2254.92,
+          "market_value": 17392.84,
+          "unrealized_pnl": 1578.44,
           "unrealized_pnl_pct": 9.98,
           "day_change_pct": -6.22,
           "tech_signal": "中性觀望",
           "tech_score": 57,
           "rsi14": 54.7,
           "reason": "HBM 高頻寬記憶體高彈性週期股，3 年年化報酬破百",
-          "weight_pct": 22.1
+          "weight_pct": 15.4
         },
         {
           "symbol": "TSM",
@@ -381,6 +381,21 @@
           "weight_pct": 7.9
         },
         {
+          "symbol": "NVDA",
+          "shares": 53.7113,
+          "avg_cost": 133.73,
+          "current_price": 141.22,
+          "market_value": 7585.11,
+          "unrealized_pnl": 402.3,
+          "unrealized_pnl_pct": 5.6,
+          "day_change_pct": 2.5,
+          "tech_signal": "中性觀望",
+          "tech_score": 57,
+          "rsi14": 46.1,
+          "reason": "AI GPU 絕對龍頭，預估 PE 壓低至 ~8x，目標價潛在空間 >80%",
+          "weight_pct": 6.7
+        },
+        {
           "symbol": "AMD",
           "shares": 13.967,
           "avg_cost": 454.44,
@@ -394,21 +409,6 @@
           "rsi14": 57.6,
           "reason": "資料中心 GPU 第二供應商，13F 機構 8 加 2 減高度加碼",
           "weight_pct": 6.4
-        },
-        {
-          "symbol": "NVDA",
-          "shares": 23.1225,
-          "avg_cost": 123.81,
-          "current_price": 141.22,
-          "market_value": 3265.36,
-          "unrealized_pnl": 402.56,
-          "unrealized_pnl_pct": 14.06,
-          "day_change_pct": 2.5,
-          "tech_signal": "中性觀望",
-          "tech_score": 57,
-          "rsi14": 46.1,
-          "reason": "AI GPU 絕對龍頭，預估 PE 壓低至 ~8x，目標價潛在空間 >80%",
-          "weight_pct": 2.9
         }
       ],
       "backtest": {
@@ -1878,6 +1878,46 @@
     }
   ],
   "actions": [
+    {
+      "id": "ACT-S01-NVDA-761771",
+      "timestamp": "2026-12-19T08:09:21.771321+00:00",
+      "strategy_id": "S01",
+      "strategy_name": "方案 01｜AI 算力與記憶體週期突擊",
+      "symbol": "NVDA",
+      "side": "BUY",
+      "trigger_type": "即時利多新聞加碼",
+      "shares": 30.5888,
+      "price": 141.22,
+      "amount": 4319.75,
+      "reason": "AI 讀到即時利多新聞（正面情緒，情緒 +50），且技術評分 57（突破 R1 壓力位），動用戰術現金加碼 $4,320。",
+      "news_headline": "Taiwan’s record AI fundraising boom faces growing risks in 2027",
+      "realized_pnl": null,
+      "current_price": 141.22,
+      "post_move_pct": 0.0,
+      "decision_edge_pct": 0.0,
+      "verdict": "觀察中",
+      "verdict_code": "neutral"
+    },
+    {
+      "id": "ACT-S01-MU-761771",
+      "timestamp": "2026-12-19T08:09:21.771292+00:00",
+      "strategy_id": "S01",
+      "strategy_name": "方案 01｜AI 算力與記憶體週期突擊",
+      "symbol": "MU",
+      "side": "SELL",
+      "trigger_type": "即時利空新聞避險",
+      "shares": 9.244,
+      "price": 806.37,
+      "amount": 7454.08,
+      "reason": "AI 讀到即時利空新聞（負面情緒，情緒 -100），搭配股價變動 -6.22% / 跌破 S1 支撐位，主動減碼 30% 降低下檔風險。",
+      "news_headline": "MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test",
+      "realized_pnl": 676.48,
+      "current_price": 806.37,
+      "post_move_pct": 0.0,
+      "decision_edge_pct": -0.0,
+      "verdict": "觀察中",
+      "verdict_code": "neutral"
+    },
     {
       "id": "ACT-S10-VRT-15495",
       "timestamp": "2026-12-19T00:26:55.495720+00:00",
@@ -4237,49 +4277,79 @@
       "decision_edge_pct": -14.9,
       "verdict": "待檢討 ✗",
       "verdict_code": "bad"
-    },
-    {
-      "id": "ACT-S09-ETN-913166",
-      "timestamp": "2026-12-16T13:48:33.166236+00:00",
-      "strategy_id": "S09",
-      "strategy_name": "方案 09｜非科技實業、醫療與金融 Alpha",
-      "symbol": "ETN",
-      "side": "BUY",
-      "trigger_type": "超跌低接加碼",
-      "shares": 6.6607,
-      "price": 306.34,
-      "amount": 2040.44,
-      "reason": "RSI(14) 降至 36.3 進入低檔超賣區且 13F 機構籌碼未轉空，執行左側分批加碼 $2,040 攤平成本。",
-      "news_headline": null,
-      "realized_pnl": null,
-      "current_price": 335.34,
-      "post_move_pct": 9.47,
-      "decision_edge_pct": 9.47,
-      "verdict": "好決策 ✓",
-      "verdict_code": "good"
-    },
-    {
-      "id": "ACT-S07-GOOGL-913166",
-      "timestamp": "2026-12-16T13:48:33.166181+00:00",
-      "strategy_id": "S07",
-      "strategy_name": "方案 07｜GARP 合理估值成長精選",
-      "symbol": "GOOGL",
-      "side": "BUY",
-      "trigger_type": "超跌低接加碼",
-      "shares": 15.6817,
-      "price": 262.57,
-      "amount": 4117.54,
-      "reason": "RSI(14) 降至 34.1 進入低檔超賣區且 13F 機構籌碼未轉空，執行左側分批加碼 $4,118 攤平成本。",
-      "news_headline": null,
-      "realized_pnl": null,
-      "current_price": 282.49,
-      "post_move_pct": 7.59,
-      "decision_edge_pct": 7.59,
-      "verdict": "好決策 ✓",
-      "verdict_code": "good"
     }
   ],
   "news_log": [
+    {
+      "key": "MU:mu, sndk, other memory stocks under pressure? dan ives warns memory names face ‘guilty until proven innocent’ test",
+      "symbol": "MU",
+      "title": "MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test",
+      "publisher": "Stocktwits",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mu-sndk-other-memory-stocks-075117099.html",
+      "published_at": "2026-12-19T07:51:17+00:00",
+      "read_at": "2026-12-19T08:09:21.770613+00:00",
+      "score": -100,
+      "impact": "利空風險",
+      "impact_code": "bearish",
+      "catalysts": [],
+      "triggered_action": "S01 SELL MU"
+    },
+    {
+      "key": "NVDA:spacex's $32 billion in new debt comes with a costly surprise",
+      "symbol": "NVDA",
+      "title": "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/spacexs-32-billion-debt-comes-075002927.html",
+      "published_at": "2026-12-19T07:50:02+00:00",
+      "read_at": "2026-12-19T08:09:21.770574+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:taiwan’s record ai fundraising boom faces growing risks in 2027",
+      "symbol": "NVDA",
+      "title": "Taiwan’s record AI fundraising boom faces growing risks in 2027",
+      "publisher": "Investing.com",
+      "link": "https://finance.yahoo.com/technology/ai/articles/taiwan-record-ai-fundraising-boom-074056190.html",
+      "published_at": "2026-12-19T07:40:56+00:00",
+      "read_at": "2026-12-19T08:09:21.770585+00:00",
+      "score": 50,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": "S01 BUY NVDA"
+    },
+    {
+      "key": "NVDA:nvidia shock has investors looking at okta datadog and mongodb stock",
+      "symbol": "NVDA",
+      "title": "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shock-investors-looking-okta-071106617.html",
+      "published_at": "2026-12-19T07:11:06+00:00",
+      "read_at": "2026-12-19T08:09:21.770592+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "COST:costco, sam’s club finally agree on key store policy",
+      "symbol": "COST",
+      "title": "Costco, Sam’s Club finally agree on key store policy",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/small-business/articles/costco-sam-club-finally-agree-000000754.html",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "read_at": "2026-12-19T08:09:21.770234+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
     {
       "key": "MU:what warren buffett would say about the micron earnings sell-off (hint: it's bullish)",
       "symbol": "MU",
@@ -5347,84 +5417,6 @@
       "score": -100,
       "impact": "利空風險",
       "impact_code": "bearish",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "AMZN:where will constellation energy stock be in 5 years? these 3 nuclear deals hold the answer.",
-      "symbol": "AMZN",
-      "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/where-constellation-energy-stock-5-230501230.html",
-      "published_at": "2026-12-18T23:05:01+00:00",
-      "read_at": "2026-12-18T23:20:43.197801+00:00",
-      "score": 45,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "簽署新合約/大單"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "CEG:where will constellation energy stock be in 5 years? these 3 nuclear deals hold the answer.",
-      "symbol": "CEG",
-      "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/where-constellation-energy-stock-5-230501230.html",
-      "published_at": "2026-12-18T23:05:01+00:00",
-      "read_at": "2026-12-18T23:20:43.197855+00:00",
-      "score": 45,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "簽署新合約/大單"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "GOOGL:where will constellation energy stock be in 5 years? these 3 nuclear deals hold the answer.",
-      "symbol": "GOOGL",
-      "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/where-constellation-energy-stock-5-230501230.html",
-      "published_at": "2026-12-18T23:05:01+00:00",
-      "read_at": "2026-12-18T23:20:43.198046+00:00",
-      "score": 45,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "簽署新合約/大單"
-      ],
-      "triggered_action": "S04 BUY GOOGL"
-    },
-    {
-      "key": "META:where will constellation energy stock be in 5 years? these 3 nuclear deals hold the answer.",
-      "symbol": "META",
-      "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/where-constellation-energy-stock-5-230501230.html",
-      "published_at": "2026-12-18T23:05:01+00:00",
-      "read_at": "2026-12-18T23:20:43.198346+00:00",
-      "score": 45,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "簽署新合約/大單"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:is solana ahead in the quantum race? its co-founder just shared a timeline.",
-      "symbol": "NVDA",
-      "title": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/solana-ahead-quantum-race-co-225502347.html",
-      "published_at": "2026-12-18T22:55:02+00:00",
-      "read_at": "2026-12-18T23:20:43.198464+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
       "catalysts": [],
       "triggered_action": null
     }
