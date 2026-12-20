@@ -4,18 +4,18 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 276.5,
-    "cycle_count": 280,
-    "last_cycle_at": "2026-12-20T05:56:20.572455+00:00",
-    "last_cycle_ms": 2279,
+    "uptime_hours": 277.1,
+    "cycle_count": 281,
+    "last_cycle_at": "2026-12-20T06:31:38.799409+00:00",
+    "last_cycle_ms": 1958,
     "interval_sec": 180,
-    "news_read_total": 6594,
+    "news_read_total": 6597,
     "total_actions": 250,
     "dynamic_actions": 250,
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-20 00:56:20 ET"
+      "et_time": "2026-12-20 01:31:38 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -23,7 +23,7 @@
     "review_due_date": "2026-12-22",
     "review_due_at": "2026-12-22T17:28:22.403075+00:00",
     "days_left": 2,
-    "hours_left": 11,
+    "hours_left": 10,
     "is_review_due": false,
     "completed_reviews": 0
   },
@@ -4281,6 +4281,50 @@
   ],
   "news_log": [
     {
+      "key": "NVDA:nvidia's jensen huang is '90%' safe as ceo after congressional testimony, says dan ives, but warns 'knives will be sharper'",
+      "symbol": "NVDA",
+      "title": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
+      "publisher": "Stocktwits",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidias-jensen-huang-90-safe-060548618.html",
+      "published_at": "2026-12-20T06:05:48+00:00",
+      "read_at": "2026-12-20T06:31:38.798164+00:00",
+      "score": -100,
+      "impact": "利空風險",
+      "impact_code": "bearish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:prediction: where spacex stock goes after the tesla merger decision",
+      "symbol": "NVDA",
+      "title": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-where-spacex-stock-goes-055002016.html",
+      "published_at": "2026-12-20T05:50:02+00:00",
+      "read_at": "2026-12-20T06:31:38.798175+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "AVGO:broadcom ceo sends a strong warning to nvidia investors",
+      "symbol": "AVGO",
+      "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-sends-strong-warning-020300728.html",
+      "published_at": "2026-12-20T02:03:00+00:00",
+      "read_at": "2026-12-20T06:31:38.797037+00:00",
+      "score": -45,
+      "impact": "利空風險",
+      "impact_code": "bearish",
+      "catalysts": [
+        "發布獲利/營運預警"
+      ],
+      "triggered_action": null
+    },
+    {
       "key": "NVDA:should you buy nvidia stock before jensen huang's next keynote? here's the price where i'd load up.",
       "symbol": "NVDA",
       "title": "Should You Buy Nvidia Stock Before Jensen Huang's Next Keynote? Here's the Price Where I'd Load Up.",
@@ -5373,48 +5417,6 @@
       "score": -100,
       "impact": "利空風險",
       "impact_code": "bearish",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "PLTR:cathie wood keeps selling nvidia, ark also cuts meta, palantir, amazon stakes",
-      "symbol": "PLTR",
-      "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
-      "publisher": "Benzinga",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html",
-      "published_at": "2026-12-19T19:00:07+00:00",
-      "read_at": "2026-12-19T20:07:01.907235+00:00",
-      "score": -100,
-      "impact": "利空風險",
-      "impact_code": "bearish",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:cathie wood keeps selling nvidia, ark also cuts meta, palantir, amazon stakes",
-      "symbol": "NVDA",
-      "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
-      "publisher": "Benzinga",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html",
-      "published_at": "2026-12-19T19:00:07+00:00",
-      "read_at": "2026-12-19T20:07:01.907294+00:00",
-      "score": -100,
-      "impact": "利空風險",
-      "impact_code": "bearish",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "MU:nand demand runs “above our available supply” through 2028, says micron’s ceo. sandisk’s near-term hit looks temporary",
-      "symbol": "MU",
-      "title": "NAND Demand Runs “Above Our Available Supply” Through 2028, Says Micron’s CEO. Sandisk’s Near-Term Hit Looks Temporary",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nand-demand-runs-above-available-185037679.html",
-      "published_at": "2026-12-19T18:50:37+00:00",
-      "read_at": "2026-12-19T20:07:01.907059+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
       "catalysts": [],
       "triggered_action": null
     }
