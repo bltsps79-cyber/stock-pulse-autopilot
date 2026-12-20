@@ -4,18 +4,18 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 289.7,
-    "cycle_count": 299,
-    "last_cycle_at": "2026-12-20T19:11:43.630881+00:00",
-    "last_cycle_ms": 2796,
+    "uptime_hours": 290.3,
+    "cycle_count": 300,
+    "last_cycle_at": "2026-12-20T19:44:28.026244+00:00",
+    "last_cycle_ms": 2242,
     "interval_sec": 180,
-    "news_read_total": 6802,
+    "news_read_total": 6807,
     "total_actions": 250,
     "dynamic_actions": 250,
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-20 14:11:43 ET"
+      "et_time": "2026-12-20 14:44:28 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -23,7 +23,7 @@
     "review_due_date": "2026-12-22",
     "review_due_at": "2026-12-22T17:28:22.403075+00:00",
     "days_left": 1,
-    "hours_left": 22,
+    "hours_left": 21,
     "is_review_due": false,
     "completed_reviews": 0
   },
@@ -4281,6 +4281,78 @@
   ],
   "news_log": [
     {
+      "key": "COST:major bread maker recalls 36 products sold at walmart, costco, aldi, target",
+      "symbol": "COST",
+      "title": "Major bread maker recalls 36 products sold at Walmart, Costco, Aldi, Target",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/healthcare/articles/major-bread-maker-recalls-36-193300942.html",
+      "published_at": "2026-12-20T19:33:00+00:00",
+      "read_at": "2026-12-20T19:44:28.024649+00:00",
+      "score": -45,
+      "impact": "利空風險",
+      "impact_code": "bearish",
+      "catalysts": [
+        "產品召回事件"
+      ],
+      "triggered_action": null
+    },
+    {
+      "key": "MU:ai has “just elongated the cycle” for memory, per bloomberg intelligence. micron hasn’t escaped the boom and bust",
+      "symbol": "MU",
+      "title": "AI Has “Just Elongated the Cycle” for Memory, per Bloomberg Intelligence. Micron Hasn’t Escaped the Boom and Bust",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-just-elongated-cycle-memory-192141022.html",
+      "published_at": "2026-12-20T19:21:41+00:00",
+      "read_at": "2026-12-20T19:44:28.025344+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "UBER:opinion: the market is pricing in “an av apocalypse” for uber that isn’t coming, per scott galloway",
+      "symbol": "UBER",
+      "title": "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-market-pricing-av-apocalypse-192059215.html",
+      "published_at": "2026-12-20T19:20:59+00:00",
+      "read_at": "2026-12-20T19:44:28.025578+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:3 things that will determine what happens to nvidia stock in 2027",
+      "symbol": "NVDA",
+      "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/news/3-things-determine-happens-nvidia-190501173.html",
+      "published_at": "2026-12-20T19:05:01+00:00",
+      "read_at": "2026-12-20T19:44:28.025259+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "AVGO:63% of businesses expect anthropic to take the biggest share of new ai spend. that’s great news for amazon",
+      "symbol": "AVGO",
+      "title": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/technology/ai/articles/63-businesses-expect-anthropic-biggest-150626970.html",
+      "published_at": "2026-12-20T15:06:26+00:00",
+      "read_at": "2026-12-20T19:44:28.024561+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
       "key": "NVDA:wall street's \"shadow banks\" are quietly paying up to 11% in dividends. did the fed just give them a 2027 tailwind?",
       "symbol": "NVDA",
       "title": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
@@ -5342,82 +5414,6 @@
       "impact": "利多催化",
       "impact_code": "bullish",
       "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "MU:“$16.5 billion in customer guarantees” back sandisk’s $88.9 billion of floor-price contracts. micron’s nand warning hits softer here",
-      "symbol": "MU",
-      "title": "“$16.5 Billion in Customer Guarantees” Back Sandisk’s $88.9 Billion of Floor-Price Contracts. Micron’s NAND Warning Hits Softer Here",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/16-5-billion-customer-guarantees-150621892.html",
-      "published_at": "2026-12-20T15:06:21+00:00",
-      "read_at": "2026-12-20T15:46:00.650644+00:00",
-      "score": -100,
-      "impact": "利空風險",
-      "impact_code": "bearish",
-      "catalysts": [
-        "發布獲利/營運預警"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "LLY:opinion: glp-1s are “the more transformative technology,” per scott galloway. their sales now top openai and anthropic combined, he says",
-      "symbol": "LLY",
-      "title": "Opinion: GLP-1s Are “the More Transformative Technology,” per Scott Galloway. Their Sales Now Top OpenAI and Anthropic Combined, He Says",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/healthcare/articles/opinion-glp-1s-more-transformative-150619703.html",
-      "published_at": "2026-12-20T15:06:19+00:00",
-      "read_at": "2026-12-20T15:46:00.650325+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "MU:micron’s capex trim is bad news for lam research. here’s the number that matters",
-      "symbol": "MU",
-      "title": "Micron’s Capex Trim Is Bad News for Lam Research. Here’s the Number That Matters",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-capex-trim-bad-news-150616431.html",
-      "published_at": "2026-12-20T15:06:16+00:00",
-      "read_at": "2026-12-20T15:46:00.650658+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:prediction: this 1 vanguard etf will outperform the s&p 500 for the next decade",
-      "symbol": "NVDA",
-      "title": "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-1-vanguard-etf-outperform-150502610.html",
-      "published_at": "2026-12-20T15:05:02+00:00",
-      "read_at": "2026-12-20T15:46:00.650607+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "評級優於大盤"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "SPY:prediction: this 1 vanguard etf will outperform the s&p 500 for the next decade",
-      "symbol": "SPY",
-      "title": "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-1-vanguard-etf-outperform-150502610.html",
-      "published_at": "2026-12-20T15:05:02+00:00",
-      "read_at": "2026-12-20T15:46:00.650792+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "評級優於大盤"
-      ],
       "triggered_action": null
     }
   ],
