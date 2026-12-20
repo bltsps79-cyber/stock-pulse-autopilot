@@ -4,18 +4,18 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 272.0,
-    "cycle_count": 273,
-    "last_cycle_at": "2026-12-20T01:30:06.901848+00:00",
-    "last_cycle_ms": 1964,
+    "uptime_hours": 272.6,
+    "cycle_count": 274,
+    "last_cycle_at": "2026-12-20T02:06:38.212576+00:00",
+    "last_cycle_ms": 2644,
     "interval_sec": 180,
-    "news_read_total": 6569,
+    "news_read_total": 6573,
     "total_actions": 250,
     "dynamic_actions": 250,
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-19 20:30:06 ET"
+      "et_time": "2026-12-19 21:06:38 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -4281,6 +4281,64 @@
   ],
   "news_log": [
     {
+      "key": "NVDA:trump admin’s clumsy nvidia moves are more crony than capitalism — and have crippled its stock price",
+      "symbol": "NVDA",
+      "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
+      "publisher": "NY Post",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/trump-admin-clumsy-nvidia-moves-013917704.html",
+      "published_at": "2026-12-20T01:39:17+00:00",
+      "read_at": "2026-12-20T02:06:38.211678+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:tech’s perfect storm isn’t over: why yorkville is still betting on ai",
+      "symbol": "NVDA",
+      "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
+      "publisher": "Investing.com",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html",
+      "published_at": "2026-12-20T00:25:00+00:00",
+      "read_at": "2026-12-20T02:06:38.211698+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "LLY:opinion: pharma’s giants will be “vertically integrated ai companies” in 10 years, per elad gil. eli lilly should worry",
+      "symbol": "LLY",
+      "title": "Opinion: Pharma’s Giants Will Be “Vertically Integrated AI Companies” in 10 Years, per Elad Gil. Eli Lilly Should Worry",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/healthcare/articles/opinion-pharma-giants-vertically-integrated-111816320.html",
+      "published_at": "2026-12-19T11:18:16+00:00",
+      "read_at": "2026-12-20T02:06:38.211509+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "CEG:nuscale soars 15% as nuclear stocks rally: white house adviser hails “the new american nuclear renaissance”",
+      "symbol": "CEG",
+      "title": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nuscale-soars-15-nuclear-stocks-205212395.html",
+      "published_at": "2026-12-18T20:52:12+00:00",
+      "read_at": "2026-12-20T02:06:38.211204+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [
+        "資金大舉回流"
+      ],
+      "triggered_action": null
+    },
+    {
       "key": "AMZN:amazon could be the catalyst vistra stock needs",
       "symbol": "AMZN",
       "title": "Amazon Could Be the Catalyst Vistra Stock Needs",
@@ -5346,64 +5404,6 @@
       "impact": "中性資訊",
       "impact_code": "neutral",
       "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "MU:hbm will “triple year-over-year” in 2027, says micron’s ceo. sold out, micron leaves the overflow to sk hynix",
-      "symbol": "MU",
-      "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/technology/articles/hbm-triple-over-2027-says-163638714.html",
-      "published_at": "2026-12-19T16:36:38+00:00",
-      "read_at": "2026-12-19T17:51:22.915702+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "TSM:hbm will “triple year-over-year” in 2027, says micron’s ceo. sold out, micron leaves the overflow to sk hynix",
-      "symbol": "TSM",
-      "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/technology/articles/hbm-triple-over-2027-says-163638714.html",
-      "published_at": "2026-12-19T16:36:38+00:00",
-      "read_at": "2026-12-19T17:51:22.915886+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "LLY:is eli lilly the next nvidia? cio says weight-loss opportunity is ‘just getting started’ as morgan stanley sees 35% upside",
-      "symbol": "LLY",
-      "title": "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
-      "publisher": "Benzinga",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-next-nvidia-cio-230004663.html",
-      "published_at": "2026-12-18T23:00:04+00:00",
-      "read_at": "2026-12-19T17:51:22.915389+00:00",
-      "score": -100,
-      "impact": "利空風險",
-      "impact_code": "bearish",
-      "catalysts": [],
-      "triggered_action": "S10 SELL LLY"
-    },
-    {
-      "key": "ETN:eaton stock jumps as chip stocks rally",
-      "symbol": "ETN",
-      "title": "Eaton Stock Jumps As Chip Stocks Rally",
-      "publisher": "Trefis",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/eaton-stock-jumps-chip-stocks-161402262.html",
-      "published_at": "2026-12-18T16:14:02+00:00",
-      "read_at": "2026-12-19T17:51:22.915201+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "資金大舉回流"
-      ],
       "triggered_action": null
     }
   ],
