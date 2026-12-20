@@ -4,18 +4,18 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 274.7,
-    "cycle_count": 277,
-    "last_cycle_at": "2026-12-20T04:07:40.546170+00:00",
-    "last_cycle_ms": 2271,
+    "uptime_hours": 275.3,
+    "cycle_count": 278,
+    "last_cycle_at": "2026-12-20T04:45:59.360192+00:00",
+    "last_cycle_ms": 2045,
     "interval_sec": 180,
-    "news_read_total": 6586,
+    "news_read_total": 6588,
     "total_actions": 250,
     "dynamic_actions": 250,
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-19 23:07:40 ET"
+      "et_time": "2026-12-19 23:45:59 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -23,7 +23,7 @@
     "review_due_date": "2026-12-22",
     "review_due_at": "2026-12-22T17:28:22.403075+00:00",
     "days_left": 2,
-    "hours_left": 13,
+    "hours_left": 12,
     "is_review_due": false,
     "completed_reviews": 0
   },
@@ -4281,6 +4281,38 @@
   ],
   "news_log": [
     {
+      "key": "META:meta power deal might change the case for investing in vistra (vst)",
+      "symbol": "META",
+      "title": "Meta Power Deal Might Change The Case For Investing In Vistra (VST)",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/energy/articles/meta-power-deal-might-change-041241881.html",
+      "published_at": "2026-12-20T04:12:41+00:00",
+      "read_at": "2026-12-20T04:45:59.358895+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [
+        "簽署新合約/大單"
+      ],
+      "triggered_action": null
+    },
+    {
+      "key": "VST:meta power deal might change the case for investing in vistra (vst)",
+      "symbol": "VST",
+      "title": "Meta Power Deal Might Change The Case For Investing In Vistra (VST)",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/energy/articles/meta-power-deal-might-change-041241881.html",
+      "published_at": "2026-12-20T04:12:41+00:00",
+      "read_at": "2026-12-20T04:45:59.359585+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [
+        "簽署新合約/大單"
+      ],
+      "triggered_action": null
+    },
+    {
       "key": "MU:micron stock slides nearly 7% overnight: sanjay mehrotra calls memory market ‘totally undersupplied’ through 2028",
       "symbol": "MU",
       "title": "Micron Stock Slides Nearly 7% Overnight: Sanjay Mehrotra Calls Memory Market ‘Totally Undersupplied’ Through 2028",
@@ -5376,34 +5408,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-resets-micron-stock-190300532.html",
       "published_at": "2026-12-19T19:03:00+00:00",
       "read_at": "2026-12-19T19:40:14.101298+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "SPY:the s&p 500 is 43 points from ending a 3-month losing streak",
-      "symbol": "SPY",
-      "title": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-43-points-ending-121751504.html",
-      "published_at": "2026-12-19T12:17:51+00:00",
-      "read_at": "2026-12-19T19:40:14.101593+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "VST:permian data centers offer shale drillers a gas glut fix",
-      "symbol": "VST",
-      "title": "Permian Data Centers Offer Shale Drillers a Gas Glut Fix",
-      "publisher": "CRE Daily",
-      "link": "https://finance.yahoo.com/energy/articles/permian-data-centers-offer-shale-180027272.html",
-      "published_at": "2026-12-18T18:00:27+00:00",
-      "read_at": "2026-12-19T19:40:14.101900+00:00",
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
