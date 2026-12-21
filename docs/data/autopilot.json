@@ -4,18 +4,18 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 294.0,
-    "cycle_count": 305,
-    "last_cycle_at": "2026-12-20T23:27:47.341861+00:00",
-    "last_cycle_ms": 2125,
+    "uptime_hours": 294.6,
+    "cycle_count": 306,
+    "last_cycle_at": "2026-12-21T00:03:59.421717+00:00",
+    "last_cycle_ms": 1613,
     "interval_sec": 180,
-    "news_read_total": 6830,
+    "news_read_total": 6831,
     "total_actions": 250,
     "dynamic_actions": 250,
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-20 18:27:47 ET"
+      "et_time": "2026-12-20 19:03:59 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -23,14 +23,14 @@
     "review_due_date": "2026-12-22",
     "review_due_at": "2026-12-22T17:28:22.403075+00:00",
     "days_left": 1,
-    "hours_left": 18,
+    "hours_left": 17,
     "is_review_due": false,
     "completed_reviews": 0
   },
   "overview": {
     "total_initial_capital": 1000000.0,
-    "total_equity": 1055865.35,
-    "total_pnl": 55865.35,
+    "total_equity": 1055865.36,
+    "total_pnl": 55865.36,
     "total_return_pct": 5.59,
     "spy_return_pct": 0.76,
     "qqq_return_pct": 4.83,
@@ -47,9 +47,9 @@
   },
   "audit": {
     "evaluated_count": 250,
-    "good_count": 129,
+    "good_count": 128,
     "bad_count": 75,
-    "win_rate_pct": 63.2,
+    "win_rate_pct": 63.1,
     "best_actions": [
       {
         "id": "ACT-S01-MRVL-913166",
@@ -308,17 +308,17 @@
           "reason": "光通訊 DSP 與客製化晶片衛星部位，放大週期彈性"
         }
       ],
-      "equity": 112630.19,
+      "equity": 112630.2,
       "initial_capital": 100000.0,
-      "cash": 1728.49,
-      "cash_pct": 1.5,
-      "invested_value": 110901.7,
-      "total_pnl": 12630.19,
+      "cash": 4285.25,
+      "cash_pct": 3.8,
+      "invested_value": 108344.95,
+      "total_pnl": 12630.2,
       "total_return_pct": 12.63,
       "alpha_vs_spy_pct": 11.87,
-      "unrealized_pnl": 11066.79,
-      "realized_pnl": 1562.24,
-      "action_count": 101,
+      "unrealized_pnl": 10834.77,
+      "realized_pnl": 1794.27,
+      "action_count": 102,
       "positions": [
         {
           "symbol": "AVGO",
@@ -381,21 +381,6 @@
           "weight_pct": 11.7
         },
         {
-          "symbol": "MU",
-          "shares": 10.569,
-          "avg_cost": 733.19,
-          "current_price": 806.37,
-          "market_value": 8522.52,
-          "unrealized_pnl": 773.43,
-          "unrealized_pnl_pct": 9.98,
-          "day_change_pct": -6.22,
-          "tech_signal": "中性觀望",
-          "tech_score": 57,
-          "rsi14": 54.7,
-          "reason": "HBM 高頻寬記憶體高彈性週期股，3 年年化報酬破百",
-          "weight_pct": 7.6
-        },
-        {
           "symbol": "AMD",
           "shares": 13.967,
           "avg_cost": 454.44,
@@ -409,6 +394,21 @@
           "rsi14": 57.6,
           "reason": "資料中心 GPU 第二供應商，13F 機構 8 加 2 減高度加碼",
           "weight_pct": 6.4
+        },
+        {
+          "symbol": "MU",
+          "shares": 7.3983,
+          "avg_cost": 733.19,
+          "current_price": 806.37,
+          "market_value": 5965.77,
+          "unrealized_pnl": 541.41,
+          "unrealized_pnl_pct": 9.98,
+          "day_change_pct": -6.22,
+          "tech_signal": "中性觀望",
+          "tech_score": 57,
+          "rsi14": 54.7,
+          "reason": "HBM 高頻寬記憶體高彈性週期股，3 年年化報酬破百",
+          "weight_pct": 5.3
         }
       ],
       "backtest": {
@@ -1878,6 +1878,26 @@
     }
   ],
   "actions": [
+    {
+      "id": "ACT-S01-MU-439421",
+      "timestamp": "2026-12-21T00:03:59.421487+00:00",
+      "strategy_id": "S01",
+      "strategy_name": "方案 01｜AI 算力與記憶體週期突擊",
+      "symbol": "MU",
+      "side": "SELL",
+      "trigger_type": "即時利空新聞避險",
+      "shares": 3.1707,
+      "price": 806.37,
+      "amount": 2556.76,
+      "reason": "AI 讀到即時利空新聞（負面情緒，情緒 -100），搭配股價變動 -6.22% / 跌破 S1 支撐位，主動減碼 30% 降低下檔風險。",
+      "news_headline": "Sandisk (SNDK) Stock Falls As Weak NAND Outlook Hits Chip Sector",
+      "realized_pnl": 232.03,
+      "current_price": 806.37,
+      "post_move_pct": 0.0,
+      "decision_edge_pct": -0.0,
+      "verdict": "觀察中",
+      "verdict_code": "neutral"
+    },
     {
       "id": "ACT-S05-JPM-984675",
       "timestamp": "2026-12-20T16:43:04.675223+00:00",
@@ -4257,29 +4277,23 @@
       "decision_edge_pct": 8.6,
       "verdict": "好決策 ✓",
       "verdict_code": "good"
-    },
-    {
-      "id": "ACT-S03-CEG-785229",
-      "timestamp": "2026-12-16T22:56:25.229927+00:00",
-      "strategy_id": "S03",
-      "strategy_name": "方案 03｜AI 電力、電網與散熱實體基建",
-      "symbol": "CEG",
-      "side": "BUY",
-      "trigger_type": "即時利多新聞加碼",
-      "shares": 19.9691,
-      "price": 252.0,
-      "amount": 5032.21,
-      "reason": "AI 讀到即時利多新聞（強勢上攻，情緒 +100），且技術評分 64（突破 R1 壓力位），動用戰術現金加碼 $5,032。",
-      "news_headline": "Corning Stock Has The Bull Case Changed After Fiber Demand Surged",
-      "realized_pnl": null,
-      "current_price": 273.67,
-      "post_move_pct": 8.6,
-      "decision_edge_pct": 8.6,
-      "verdict": "好決策 ✓",
-      "verdict_code": "good"
     }
   ],
   "news_log": [
+    {
+      "key": "MU:sandisk (sndk) stock falls as weak nand outlook hits chip sector",
+      "symbol": "MU",
+      "title": "Sandisk (SNDK) Stock Falls As Weak NAND Outlook Hits Chip Sector",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-falls-weak-231036946.html",
+      "published_at": "2026-12-20T23:10:36+00:00",
+      "read_at": "2026-12-21T00:03:59.420619+00:00",
+      "score": -100,
+      "impact": "利空風險",
+      "impact_code": "bearish",
+      "catalysts": [],
+      "triggered_action": "S01 SELL MU"
+    },
     {
       "key": "CRWD:dow jones futures rise after big market rally; crowdstrike, tesla, spacex among 17 buys",
       "symbol": "CRWD",
@@ -5412,20 +5426,6 @@
       "link": "https://finance.yahoo.com/technology/articles/rivians-robotaxi-2-advantages-investors-160301727.html",
       "published_at": "2026-12-20T16:03:01+00:00",
       "read_at": "2026-12-20T16:43:04.674309+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:didn't get anthropic shares at $74? 3 industrial stocks that get paid every time it spends a dollar on data centers.",
-      "symbol": "NVDA",
-      "title": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/didnt-anthropic-shares-74-3-160301054.html",
-      "published_at": "2026-12-20T16:03:01+00:00",
-      "read_at": "2026-12-20T16:43:04.674322+00:00",
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
