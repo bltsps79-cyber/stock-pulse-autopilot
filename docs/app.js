@@ -1217,74 +1217,37 @@
     $("ap-bench-spy").innerHTML = `SPY <span class="${dirClass(ov.spy_return_pct)}">${fmtSignedPct(ov.spy_return_pct)}</span>`;
     $("ap-bench-qqq").innerHTML = `QQQ <span class="${dirClass(ov.qqq_return_pct)}">${fmtSignedPct(ov.qqq_return_pct)}</span>`;
 
-    if (ov.leader) {
-      $("ap-leader-text").innerHTML = `<span class="up">領先 ${ov.leader.id}</span> <span class="mono ${dirClass(ov.leader.return_pct)}">${fmtSignedPct(ov.leader.return_pct)}</span>`;
-    }
-    if (ov.laggard) {
-      $("ap-laggard-text").innerHTML = `落後 ${ov.laggard.id} <span class="mono ${dirClass(ov.laggard.return_pct)}">${fmtSignedPct(ov.laggard.return_pct)}</span>`;
-    }
+    const tTonight = st.trades_tonight ?? 0;
+    const tMax = st.max_trades_per_night ?? 1;
+    const winLabel = st.trading_window_open ? "開盤監控中 (09:45–15:50 ET)" : "休市中 · 僅讀新聞不交易";
+    $("ap-leader-text").innerHTML = `<span class="${tTonight >= tMax ? "flat" : "up"}">今晚已出手 ${tTonight} / ${tMax} 筆</span>`;
+    $("ap-laggard-text").textContent = `${winLabel} · 單股冷卻 72h`;
 
     $("ap-win-rate").textContent = aud.win_rate_pct !== null && aud.win_rate_pct !== undefined ? `${aud.win_rate_pct}%` : "累積驗證中";
     $("ap-win-breakdown").innerHTML = `好決策 <span class="up">${aud.good_count ?? 0}</span> / 待檢討 <span class="down">${aud.bad_count ?? 0}</span>（共評核 ${aud.evaluated_count ?? 0} 筆）`;
 
-    // 10 Portfolios Table
     const pfs = [...(d.portfolios || [])];
-    pfs.sort((a, b) => {
-      if (state.apSort === "return") return (b.total_return_pct ?? -999) - (a.total_return_pct ?? -999);
-      if (state.apSort === "cagr_3y") return ((b.backtest || {}).cagr_3y ?? -999) - ((a.backtest || {}).cagr_3y ?? -999);
-      if (state.apSort === "sharpe") return ((b.backtest || {}).sharpe ?? -999) - ((a.backtest || {}).sharpe ?? -999);
-      if (state.apSort === "max_dd") return ((b.backtest || {}).max_dd ?? -999) - ((a.backtest || {}).max_dd ?? -999);
-      return a.id.localeCompare(b.id);
-    });
-
-    const tbody = $("ap-portfolios-body");
-    tbody.innerHTML = pfs
-      .map((p) => {
-        const bt = p.backtest || {};
-        const selected = p.id === state.selectedPortfolioId ? "selected" : "";
-        return `
-          <tr class="${selected}" data-pid="${p.id}">
-            <td>
-              <div class="sym-cell">
-                <span class="sym-ticker">${p.name}</span>
-                <span class="sym-name" style="max-width:260px">${(p.positions || []).map((x) => x.symbol).join(" · ")}</span>
-              </div>
-            </td>
-            <td><span class="signal-badge neutral">${p.style}</span></td>
-            <td class="num mono">${fmtMoney(p.equity)}</td>
-            <td class="num mono ${dirClass(p.total_return_pct)}">${fmtSignedPct(p.total_return_pct)}</td>
-            <td class="num mono ${dirClass(p.alpha_vs_spy_pct)}">${fmtSignedPct(p.alpha_vs_spy_pct)}</td>
-            <td class="num mono">${fmtNum(p.cash_pct, 1, "", "%")}</td>
-            <td class="num mono">${p.action_count} 筆</td>
-            <td class="num mono up">${bt.cagr_3y !== undefined ? fmtSignedPct(bt.cagr_3y) : "--"}</td>
-            <td class="num mono down">${bt.max_dd !== undefined ? fmtNum(bt.max_dd, 1, "", "%") : "--"}</td>
-          </tr>
-        `;
-      })
-      .join("");
-
-    tbody.querySelectorAll("tr[data-pid]").forEach((row) => {
-      row.addEventListener("click", () => {
-        state.selectedPortfolioId = row.dataset.pid;
-        renderAutopilot(state.autopilotData);
-      });
-    });
-
-    const activePf = pfs.find((p) => p.id === state.selectedPortfolioId) || pfs[0];
-    if (activePf) renderPortfolioDetail(activePf);
+    const activePf = pfs[0];
+    if (activePf) {
+      state.selectedPortfolioId = activePf.id;
+      renderPortfolioDetail(activePf, st);
+    }
     renderAutopilotActions(d);
     renderAutopilotNews(d);
     renderAutopilotAudit(d);
   }
 
-  function renderPortfolioDetail(p) {
+  function renderPortfolioDetail(p, st = {}) {
     const bt = p.backtest || {};
     $("apd-id-badge").textContent = `${p.id} · ${p.code}`;
     $("apd-style-badge").textContent = p.style;
     $("apd-risk-badge").textContent = p.risk_level;
     $("apd-target-badge").textContent = `目標年化 ${p.target_cagr}`;
     $("apd-title").textContent = p.name;
-    $("apd-cash-summary").textContent = `戰術現金 ${fmtMoney(p.cash)} (${p.cash_pct}%) · 已實現損益 ${fmtMoney(p.realized_pnl)}`;
+    $("apd-cash-summary").textContent = `狙擊現金 ${fmtMoney(p.cash)} (${p.cash_pct}%) · 最低保留 $360 · 已實現損益 ${fmtMoney(p.realized_pnl)}`;
+    if ($("apd-cycle-caption") && st.last_cycle_at) {
+      $("apd-cycle-caption").textContent = `最新雲端巡航 ${new Date(st.last_cycle_at).toLocaleString("zh-TW", { hour12: false })}`;
+    }
 
     $("apd-kpi-strip").innerHTML = `
       <div class="kv-item"><span class="kv-label">目前總淨值</span><span class="kv-val mono">${fmtMoney(p.equity)}</span></div>
@@ -1298,22 +1261,41 @@
     const hBody = $("apd-holdings-body");
     hBody.innerHTML = (p.positions || [])
       .map((pos) => {
+        const rsiTxt = pos.rsi14 !== null && pos.rsi14 !== undefined ? `RSI ${fmtNum(pos.rsi14, 1)}` : "";
         return `
           <tr>
             <td><button type="button" class="sym-jump-btn" data-jump-sym="${pos.symbol}">${pos.symbol}</button></td>
             <td class="num mono">${fmtNum(pos.weight_pct, 1, "", "%")}</td>
-            <td class="num mono">${fmtNum(pos.shares, 2)}</td>
+            <td class="num mono">${pos.shares} 股</td>
             <td class="num mono">${fmtNum(pos.avg_cost, 2, "$")}</td>
             <td class="num mono">${fmtNum(pos.current_price, 2, "$")}</td>
             <td class="num mono">${fmtMoney(pos.market_value)}</td>
             <td class="num mono ${dirClass(pos.unrealized_pnl)}">${fmtMoney(pos.unrealized_pnl)} (${fmtSignedPct(pos.unrealized_pnl_pct)})</td>
-            <td>${pos.tech_signal ? `${pos.tech_signal} (${pos.tech_score ?? "--"})` : "--"}</td>
+            <td>${rsiTxt} ${pos.tech_signal ? `· ${pos.tech_signal}` : ""}</td>
           </tr>
         `;
       })
       .join("");
 
-    hBody.querySelectorAll("[data-jump-sym]").forEach((btn) => {
+    // Render 3-stock Sniper Bench
+    const benchBody = $("apd-bench-body");
+    if (benchBody) {
+      benchBody.innerHTML = (p.sniper_bench_live || [])
+        .map(
+          (b) => `
+          <tr>
+            <td><button type="button" class="sym-jump-btn" data-jump-sym="${b.symbol}">${b.symbol}</button></td>
+            <td>${b.role}</td>
+            <td class="num mono">${fmtNum(b.price, 2, "$")}</td>
+            <td class="num mono">${fmtNum(b.rsi14, 1)}</td>
+            <td class="sr-reason-cell">${b.trigger_hint}</td>
+          </tr>
+        `
+        )
+        .join("");
+    }
+
+    document.querySelectorAll("#apd-holdings-body [data-jump-sym], #apd-bench-body [data-jump-sym]").forEach((btn) => {
       btn.addEventListener("click", async () => {
         const sym = btn.dataset.jumpSym;
         if (IS_STATIC_PAGES) {
@@ -1339,15 +1321,13 @@
     const container = $("ap-action-feed");
     let items = d.actions || [];
     if (state.apActionFilter === "dynamic") {
-      items = items.filter((a) => a.trigger_type !== "初始建倉");
+      items = items.filter((a) => !(a.trigger_type || "").includes("初始"));
     } else if (state.apActionFilter === "BUY" || state.apActionFilter === "SELL") {
       items = items.filter((a) => a.side === state.apActionFilter);
-    } else if (state.apActionFilter === "selected") {
-      items = items.filter((a) => a.strategy_id === state.selectedPortfolioId);
     }
 
     if (!items.length) {
-      container.innerHTML = `<div class="empty-state">目前篩選條件下尚無買賣決定紀錄（系統每 3 分鐘自動掃描新聞與價量，觸發條件將自動下單）。</div>`;
+      container.innerHTML = `<div class="empty-state">目前篩選條件下尚無出手紀錄（v2.0 嚴守低頻紀律：僅美股開盤時段 09:45–15:50 ET、每晚最多 1 筆高確定性交易）。</div>`;
       return;
     }
 
@@ -1360,13 +1340,13 @@
             <div class="action-top">
               <div class="action-badges">
                 <span class="side-pill ${a.side}">${a.side === "BUY" ? "買進 BUY" : "賣出 SELL"}</span>
-                <span class="news-sym mono">${a.strategy_id} · ${a.symbol}</span>
+                <span class="news-sym mono">${a.symbol}</span>
                 <span class="catalyst-chip">${a.trigger_type}</span>
               </div>
               <span class="verdict-pill ${a.verdict_code}">${a.verdict} (${fmtSignedPct(a.decision_edge_pct)})</span>
             </div>
             <div class="action-nums mono">
-              ${fmtNum(a.shares, 2)} 股 @ $${fmtNum(a.price, 2)}（現價 $${fmtNum(a.current_price, 2)}）· 金額 ${fmtMoney(a.amount)}
+              ${Math.round(a.shares)} 股 @ $${fmtNum(a.price, 2)}（現價 $${fmtNum(a.current_price, 2)}）· 金額 ${fmtMoney(a.amount)}
             </div>
             <div class="action-reason">${a.reason}</div>
             ${a.news_headline ? `<div class="action-news-quote">觸發新聞：${a.news_headline}</div>` : ""}
@@ -1460,7 +1440,7 @@
           </div>
           <div class="alert-detail mono">總報酬 ${fmtSignedPct(r.total_return_pct)} vs SPY ${fmtSignedPct(r.spy_return_pct)} · 勝率 ${r.win_rate_pct ?? "--"}%</div>
           <div class="alert-detail">好決策 <span class="up">${r.good_count}</span> / 待檢討 <span class="down">${r.bad_count}</span></div>
-          ${r.user_note ? `<div class="alert-title">檢討筆記：${r.user_note}</div>` : ""}
+          ${r.user_note ? `<div class="alert-title" style="white-space:pre-line;font-weight:400;line-height:1.55">${r.user_note}</div>` : ""}
         </div>
       `
       )
