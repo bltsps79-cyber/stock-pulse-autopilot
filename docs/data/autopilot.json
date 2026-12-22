@@ -4,18 +4,18 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 10 分鐘自動執行)",
     "started_at": "2026-12-08T17:28:22.403075+00:00",
     "start_date": "2026-12-08",
-    "uptime_hours": 326.8,
-    "cycle_count": 343,
-    "last_cycle_at": "2026-12-22T08:14:49.797632+00:00",
-    "last_cycle_ms": 1650,
+    "uptime_hours": 327.5,
+    "cycle_count": 344,
+    "last_cycle_at": "2026-12-22T09:00:10.744252+00:00",
+    "last_cycle_ms": 1957,
     "interval_sec": 180,
-    "news_read_total": 7604,
+    "news_read_total": 7610,
     "total_actions": 250,
     "dynamic_actions": 250,
     "session": {
-      "code": "closed",
-      "label": "美股休市",
-      "et_time": "2026-12-22 03:14:49 ET"
+      "code": "pre",
+      "label": "美股盤前交易",
+      "et_time": "2026-12-22 04:00:10 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -23,7 +23,7 @@
     "review_due_date": "2026-12-22",
     "review_due_at": "2026-12-22T17:28:22.403075+00:00",
     "days_left": 0,
-    "hours_left": 9,
+    "hours_left": 8,
     "is_review_due": false,
     "completed_reviews": 0
   },
@@ -4281,6 +4281,90 @@
   ],
   "news_log": [
     {
+      "key": "NVDA:nvidia’s jensen huang backs open model cybersecurity as openai builds its own ai stack — ‘should be defended by swarms of free models’",
+      "symbol": "NVDA",
+      "title": "Nvidia’s Jensen Huang Backs Open Model Cybersecurity As OpenAI Builds Its Own AI Stack — ‘Should Be Defended By Swarms Of Free Models’",
+      "publisher": "Stocktwits",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-jensen-huang-backs-open-084242412.html",
+      "published_at": "2026-12-22T08:42:42+00:00",
+      "read_at": "2026-12-22T09:00:10.743346+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "CRWD:crowdstrike holdings insider sold shares worth $7,528,128, according to a recent sec filing",
+      "symbol": "CRWD",
+      "title": "CrowdStrike Holdings Insider Sold Shares Worth $7,528,128, According to a Recent SEC Filing",
+      "publisher": "MT Newswires",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-insider-sold-shares-084145758.html",
+      "published_at": "2026-12-22T08:41:45+00:00",
+      "read_at": "2026-12-22T09:00:10.742726+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "PLTR:palantir technologies insider sold shares worth $1,684,080, according to a recent sec filing",
+      "symbol": "PLTR",
+      "title": "Palantir Technologies Insider Sold Shares Worth $1,684,080, According to a Recent SEC Filing",
+      "publisher": "MT Newswires",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-insider-sold-shares-083442443.html",
+      "published_at": "2026-12-22T08:34:42+00:00",
+      "read_at": "2026-12-22T09:00:10.743383+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "GOOGL:tokenease launches unified ai api platform with no top-up fees and pay-as-you-go access to leading ai models",
+      "symbol": "GOOGL",
+      "title": "TokenEase Launches Unified AI API Platform With No Top-Up Fees and Pay-As-You-Go Access to Leading AI Models",
+      "publisher": "PR Newswire",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tokenease-launches-unified-ai-api-083300977.html",
+      "published_at": "2026-12-22T08:33:00+00:00",
+      "read_at": "2026-12-22T09:00:10.742782+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "GOOGL:google, lg electronics expand automotive software collaboration",
+      "symbol": "GOOGL",
+      "title": "Google, LG Electronics Expand Automotive Software Collaboration",
+      "publisher": "MT Newswires",
+      "link": "https://finance.yahoo.com/technology/ai/articles/google-lg-electronics-expand-automotive-083011378.html",
+      "published_at": "2026-12-22T08:30:11+00:00",
+      "read_at": "2026-12-22T09:00:10.742791+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:is microsoft stock a buy after its best 4-day run since august?",
+      "symbol": "NVDA",
+      "title": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August?",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-buy-best-4-082801980.html",
+      "published_at": "2026-12-22T08:28:01+00:00",
+      "read_at": "2026-12-22T09:00:10.743355+00:00",
+      "score": 100,
+      "impact": "利多催化",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "triggered_action": null
+    },
+    {
       "key": "JPM:jp morgan picks seven european internet stocks for 2027",
       "symbol": "JPM",
       "title": "JP Morgan picks seven European internet stocks for 2027",
@@ -5328,101 +5412,6 @@
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "MU:chips’ best two days since 2002 look like a dot-com bear market rally, per btig. micron’s bounce may not hold",
-      "symbol": "MU",
-      "title": "Chips’ Best Two Days Since 2002 Look Like a Dot-Com Bear Market Rally, per BTIG. Micron’s Bounce May Not Hold",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/chips-best-two-days-since-003627675.html",
-      "published_at": "2026-12-22T00:36:27+00:00",
-      "read_at": "2026-12-22T01:45:15.902983+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "資金大舉回流"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "MU:ai is “absolutely fundamentally changing our business,” says micron’s ceo. wall street still calls it a cycle. who’s right?",
-      "symbol": "MU",
-      "title": "AI Is “Absolutely Fundamentally Changing Our Business,” Says Micron’s CEO. Wall Street Still Calls It a Cycle. Who’s Right?",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-absolutely-fundamentally-changing-business-003621757.html",
-      "published_at": "2026-12-22T00:36:21+00:00",
-      "read_at": "2026-12-22T01:45:15.902996+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [],
-      "triggered_action": null
-    },
-    {
-      "key": "AMZN:s&p 500 jumps for fourth session amid a resurgence in ai rally — nvda, ant, dkng, amzn, uber in focus",
-      "symbol": "AMZN",
-      "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-jumps-fourth-session-001746710.html",
-      "published_at": "2026-12-22T00:17:46+00:00",
-      "read_at": "2026-12-22T01:45:15.902476+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "強勢上攻",
-        "資金大舉回流"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "SPY:s&p 500 jumps for fourth session amid a resurgence in ai rally — nvda, ant, dkng, amzn, uber in focus",
-      "symbol": "SPY",
-      "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-jumps-fourth-session-001746710.html",
-      "published_at": "2026-12-22T00:17:46+00:00",
-      "read_at": "2026-12-22T01:45:15.903139+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "強勢上攻",
-        "資金大舉回流"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "UBER:s&p 500 jumps for fourth session amid a resurgence in ai rally — nvda, ant, dkng, amzn, uber in focus",
-      "symbol": "UBER",
-      "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-jumps-fourth-session-001746710.html",
-      "published_at": "2026-12-22T00:17:46+00:00",
-      "read_at": "2026-12-22T01:45:15.903238+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "強勢上攻",
-        "資金大舉回流"
-      ],
-      "triggered_action": null
-    },
-    {
-      "key": "GOOGL:oracle stock rises on ai trade optimism, us government data initiative",
-      "symbol": "GOOGL",
-      "title": "Oracle stock rises on AI trade optimism, US government data initiative",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html",
-      "published_at": "2026-12-21T22:09:02+00:00",
-      "read_at": "2026-12-22T01:45:15.902758+00:00",
-      "score": 100,
-      "impact": "利多催化",
-      "impact_code": "bullish",
       "catalysts": [],
       "triggered_action": null
     }
