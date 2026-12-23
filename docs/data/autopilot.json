@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 15.3,
-    "cycle_count": 17,
-    "last_cycle_at": "2026-12-23T05:42:59.353177+00:00",
-    "last_cycle_ms": 701,
+    "uptime_hours": 16.4,
+    "cycle_count": 18,
+    "last_cycle_at": "2026-12-23T06:50:45.070029+00:00",
+    "last_cycle_ms": 806,
     "interval_sec": 300,
-    "news_read_total": 223,
+    "news_read_total": 225,
     "total_actions": 5,
     "dynamic_actions": 0,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市",
-      "et_time": "2026-12-23 00:42:59 ET"
+      "et_time": "2026-12-23 01:50:45 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 13,
-    "hours_left": 8,
+    "hours_left": 7,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -555,6 +555,40 @@
     }
   ],
   "news_log": [
+    {
+      "key": "AMZN:x energy (xe) stock still looks expensive after its 66% slump",
+      "symbol": "AMZN",
+      "title": "X Energy (XE) Stock Still Looks Expensive After Its 66% Slump",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/x-energy-xe-stock-still-060934692.html",
+      "published_at": "2026-12-23T06:09:34+00:00",
+      "read_at": "2026-12-23T06:50:45.069269+00:00",
+      "score": -100,
+      "impact": "偏空雜訊(觀察)",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:dan ives says jensen huang has the ‘wrong view’ on nvidia succession — warns battle will spill into 2027",
+      "symbol": "NVDA",
+      "title": "Dan Ives Says Jensen Huang Has The ‘Wrong View’ On Nvidia Succession — Warns Battle Will Spill Into 2027",
+      "publisher": "Stocktwits",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-jensen-huang-054849285.html",
+      "published_at": "2026-12-23T05:48:49+00:00",
+      "read_at": "2026-12-23T06:50:45.069466+00:00",
+      "score": -100,
+      "impact": "偏空雜訊(觀察)",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "TSM:asian shares are mixed after chip stocks sank on wall street",
       "symbol": "TSM",
@@ -1905,40 +1939,6 @@
       "is_hard_bull": false,
       "is_hard_bear": false,
       "is_noise": true,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:nvidia’s credit downgrade tightens financing risks for neoclouds: analysis",
-      "symbol": "NVDA",
-      "title": "Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis",
-      "publisher": "Investing.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-credit-downgrade-tightens-financing-205804421.html",
-      "published_at": "2026-12-22T20:58:04+00:00",
-      "read_at": "2026-12-22T21:11:39.080051+00:00",
-      "score": -100,
-      "impact": "偏空雜訊(觀察)",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "GOOGL:sector update: consumer stocks rise late afternoon",
-      "symbol": "GOOGL",
-      "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205347248.html",
-      "published_at": "2026-12-22T20:53:47+00:00",
-      "read_at": "2026-12-22T21:11:39.079942+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
       "triggered_action": null
     }
   ],
