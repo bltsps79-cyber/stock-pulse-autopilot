@@ -5,10 +5,10 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 58.5,
-    "cycle_count": 61,
-    "last_cycle_at": "2026-12-25T00:57:32.581816+00:00",
-    "last_cycle_ms": 737,
+    "uptime_hours": 59.5,
+    "cycle_count": 62,
+    "last_cycle_at": "2026-12-25T01:56:46.987246+00:00",
+    "last_cycle_ms": 805,
     "interval_sec": 300,
     "news_read_total": 663,
     "total_actions": 5,
@@ -17,9 +17,9 @@
     "max_trades_per_night": 1,
     "trading_window_open": false,
     "session": {
-      "code": "after",
-      "label": "美股盤後交易",
-      "et_time": "2026-12-24 19:57:32 ET"
+      "code": "closed",
+      "label": "美股休市",
+      "et_time": "2026-12-24 20:56:46 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 11,
-    "hours_left": 13,
+    "hours_left": 12,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -346,10 +346,10 @@
           "market_value": 1418.3,
           "unrealized_pnl": 3.9,
           "unrealized_pnl_pct": 0.28,
-          "day_change_pct": 0.72,
+          "day_change_pct": 5.11,
           "tech_signal": "中性觀望",
           "tech_score": 57,
-          "rsi14": 47.4,
+          "rsi14": 46.7,
           "reason": "AI GPU 算力龍頭｜RSI 46.2 剛翻多未過熱｜Fwd P/E 8.5x｜目標價空間 +63.5%",
           "weight_pct": 19.9
         },
@@ -361,10 +361,10 @@
           "market_value": 1392.44,
           "unrealized_pnl": -39.72,
           "unrealized_pnl_pct": -2.77,
-          "day_change_pct": -0.5,
-          "tech_signal": "偏空",
-          "tech_score": 37,
-          "rsi14": 47.2,
+          "day_change_pct": 0.29,
+          "tech_signal": "中性觀望",
+          "tech_score": 57,
+          "rsi14": 47.8,
           "reason": "先進製程獨佔｜Form 4 內部人 2 買 0 賣＋13F 偏加碼｜Fwd P/E 15.3x｜目標價 +65.4%",
           "weight_pct": 19.5
         },
@@ -376,10 +376,10 @@
           "market_value": 1298.85,
           "unrealized_pnl": -66.71,
           "unrealized_pnl_pct": -4.89,
-          "day_change_pct": -0.76,
+          "day_change_pct": 2.11,
           "tech_signal": "中性觀望",
           "tech_score": 57,
-          "rsi14": 48.7,
+          "rsi14": 49.4,
           "reason": "AI 液冷與電源基建龍頭｜13F 機構 8+/2- 重倉｜剛突破 R1｜目標價 +57.3%",
           "weight_pct": 18.2
         },
@@ -391,10 +391,10 @@
           "market_value": 1171.64,
           "unrealized_pnl": 11.0,
           "unrealized_pnl_pct": 0.95,
-          "day_change_pct": 1.21,
-          "tech_signal": "偏多",
-          "tech_score": 63,
-          "rsi14": 56.0,
+          "day_change_pct": 1.03,
+          "tech_signal": "中性觀望",
+          "tech_score": 57,
+          "rsi14": 53.6,
           "reason": "低估 AI 搜尋雲端現金牛｜Fwd P/E 18.8x｜突破 R2｜低波動穩固組合底座",
           "weight_pct": 16.4
         },
@@ -406,10 +406,10 @@
           "market_value": 1096.84,
           "unrealized_pnl": 18.36,
           "unrealized_pnl_pct": 1.7,
-          "day_change_pct": 0.36,
+          "day_change_pct": 0.51,
           "tech_signal": "強力偏多",
-          "tech_score": 83,
-          "rsi14": 63.7,
+          "tech_score": 88,
+          "rsi14": 63.0,
           "reason": "AWS 雲端＋零售利潤護城河｜13F 6+/3-｜跨消費防禦分散純晶片風險",
           "weight_pct": 15.4
         }
@@ -420,7 +420,7 @@
           "role": "AI 獨立發電高彈性替補",
           "trigger_hint": "待 RSI 回落至 ≤ 36 時動用現金狙擊低接（目前 RSI 65.3 不追高）",
           "price": 148.74,
-          "rsi14": 64.7,
+          "rsi14": 64.1,
           "tech_signal": "偏多",
           "tech_score": 63
         },
@@ -429,7 +429,7 @@
           "role": "電網設備＋Form 4 5 買 0 賣替補",
           "trigger_hint": "待回測支撐 RSI ≤ 38 或突破強催化時納入替換",
           "price": 335.28,
-          "rsi14": 49.5,
+          "rsi14": 49.8,
           "tech_signal": "中性觀望",
           "tech_score": 57
         },
@@ -438,15 +438,15 @@
           "role": "客製化 AI ASIC 龍頭替補",
           "trigger_hint": "近兩週大漲 +30.5% 至 RSI 69.3，等回調降溫再分批接回",
           "price": 398.38,
-          "rsi14": 66.3,
+          "rsi14": 66.9,
           "tech_signal": "強力偏多",
           "tech_score": 83
         }
       ],
       "backtest": {
-        "cagr_3y": 42.73,
-        "ret_1y": 7.67,
-        "vol": 33.07,
+        "cagr_3y": 42.7,
+        "ret_1y": 7.66,
+        "vol": 33.09,
         "sharpe": 1.12,
         "max_dd": -34.94
       }
