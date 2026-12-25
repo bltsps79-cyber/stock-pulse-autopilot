@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 80.6,
-    "cycle_count": 84,
-    "last_cycle_at": "2026-12-25T23:00:39.782159+00:00",
-    "last_cycle_ms": 729,
+    "uptime_hours": 81.5,
+    "cycle_count": 85,
+    "last_cycle_at": "2026-12-25T23:57:59.945011+00:00",
+    "last_cycle_ms": 1054,
     "interval_sec": 300,
-    "news_read_total": 790,
+    "news_read_total": 791,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 1,
@@ -19,7 +19,7 @@
     "session": {
       "code": "after",
       "label": "美股盤後交易",
-      "et_time": "2026-12-25 18:00:39 ET"
+      "et_time": "2026-12-25 18:58:00 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 10,
-    "hours_left": 15,
+    "hours_left": 14,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "AVGO:how investors are reacting to broadcom (avgo) ai chip growth",
+      "symbol": "AVGO",
+      "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html",
+      "published_at": "2026-12-25T23:09:04+00:00",
+      "read_at": "2026-12-25T23:57:59.944204+00:00",
+      "score": 100,
+      "impact": "偏多資訊",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:here's what $10,000 in nextera energy would pay you in dividends in 2027",
       "symbol": "NVDA",
@@ -1764,23 +1781,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-jeff-bezos-got-121301698.html",
       "published_at": "2026-12-25T12:13:01+00:00",
       "read_at": "2026-12-25T12:40:46.417899+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "AVGO:tech tops 40% of the market, craig johnson says. that’s “only happened one other time.” nvidia and apple should worry",
-      "symbol": "AVGO",
-      "title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tech-tops-40-market-craig-120705214.html",
-      "published_at": "2026-12-25T12:07:05+00:00",
-      "read_at": "2026-12-25T12:40:46.417791+00:00",
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
