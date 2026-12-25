@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 64.4,
-    "cycle_count": 67,
-    "last_cycle_at": "2026-12-25T06:53:54.763138+00:00",
-    "last_cycle_ms": 882,
+    "uptime_hours": 65.5,
+    "cycle_count": 68,
+    "last_cycle_at": "2026-12-25T07:59:40.578246+00:00",
+    "last_cycle_ms": 968,
     "interval_sec": 300,
-    "news_read_total": 679,
+    "news_read_total": 680,
     "total_actions": 5,
     "dynamic_actions": 0,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市",
-      "et_time": "2026-12-25 01:53:54 ET"
+      "et_time": "2026-12-25 02:59:40 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 11,
-    "hours_left": 7,
+    "hours_left": 6,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -555,6 +555,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:nvidia stock down 25% as revenue nearly doubles: shay boloor says investors pay '60% less' per revenue dollar than at start of 2026",
+      "symbol": "NVDA",
+      "title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
+      "publisher": "Benzinga",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-25-revenue-061825046.html",
+      "published_at": "2026-12-25T06:18:25+00:00",
+      "read_at": "2026-12-25T07:59:40.577862+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "AVGO:michael burry just bought broadcom stock and got out of nvidia. here's what i think about broadcom.",
       "symbol": "AVGO",
@@ -1911,23 +1928,6 @@
       "link": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-takes-ai-ambitions-163347146.html",
       "published_at": "2026-12-24T16:33:47+00:00",
       "read_at": "2026-12-24T16:40:15.648473+00:00",
-      "score": 100,
-      "impact": "偏多資訊",
-      "impact_code": "bullish",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:underweight position in nvidia corp. (nvda) detracted as shares surged on ai chip demand",
-      "symbol": "NVDA",
-      "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/underweight-position-nvidia-corp-nvda-162735674.html",
-      "published_at": "2026-12-24T16:27:35+00:00",
-      "read_at": "2026-12-24T16:40:15.648486+00:00",
       "score": 100,
       "impact": "偏多資訊",
       "impact_code": "bullish",
