@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 57.5,
-    "cycle_count": 60,
-    "last_cycle_at": "2026-12-25T00:00:02.527710+00:00",
-    "last_cycle_ms": 783,
+    "uptime_hours": 58.5,
+    "cycle_count": 61,
+    "last_cycle_at": "2026-12-25T00:57:32.581816+00:00",
+    "last_cycle_ms": 737,
     "interval_sec": 300,
-    "news_read_total": 662,
+    "news_read_total": 663,
     "total_actions": 5,
     "dynamic_actions": 0,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "after",
       "label": "美股盤後交易",
-      "et_time": "2026-12-24 19:00:02 ET"
+      "et_time": "2026-12-24 19:57:32 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 11,
-    "hours_left": 14,
+    "hours_left": 13,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -555,6 +555,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "AMZN:amazon, walmart, netflix forced to drop endless ai customer calls",
+      "symbol": "AMZN",
+      "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-law-forces-companies-let-000000589.html",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "read_at": "2026-12-25T00:57:32.581195+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:dan ives calls chip selloff overdone relative to ai buildout strength — says hyperscaler capex is the next catalyst",
       "symbol": "NVDA",
@@ -1916,23 +1933,6 @@
       "score": 100,
       "impact": "偏多資訊",
       "impact_code": "bullish",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:spacex stock (spcx): could it be the next nvidia? a top sequoia investor thinks so.",
-      "symbol": "NVDA",
-      "title": "SpaceX Stock (SPCX): Could It Be the Next Nvidia? A Top Sequoia Investor Thinks So.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-spcx-could-next-152402583.html",
-      "published_at": "2026-12-24T15:24:02+00:00",
-      "read_at": "2026-12-24T15:41:00.068591+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
       "catalysts": [],
       "is_hard_bull": false,
       "is_hard_bear": false,
