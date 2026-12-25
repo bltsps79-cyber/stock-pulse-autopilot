@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 78.7,
-    "cycle_count": 82,
-    "last_cycle_at": "2026-12-25T21:10:37.558746+00:00",
-    "last_cycle_ms": 898,
+    "uptime_hours": 79.6,
+    "cycle_count": 83,
+    "last_cycle_at": "2026-12-25T22:02:06.416289+00:00",
+    "last_cycle_ms": 756,
     "interval_sec": 300,
-    "news_read_total": 783,
+    "news_read_total": 784,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 1,
@@ -19,7 +19,7 @@
     "session": {
       "code": "after",
       "label": "美股盤後交易",
-      "et_time": "2026-12-25 16:10:37 ET"
+      "et_time": "2026-12-25 17:02:06 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 10,
-    "hours_left": 17,
+    "hours_left": 16,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,25 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:every s&p 500 sector is up this quarter except tech, and it’s dragging the whole market down",
+      "symbol": "NVDA",
+      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/every-p-500-sector-quarter-210245442.html",
+      "published_at": "2026-12-25T21:02:45+00:00",
+      "read_at": "2026-12-25T22:02:06.415745+00:00",
+      "score": 0,
+      "impact": "大盤雜訊(忽略)",
+      "impact_code": "neutral",
+      "catalysts": [
+        "大盤/媒體雜訊過濾"
+      ],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": true,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:the vix just fell 59% in five weeks, the biggest five-week drop on weekly closes since 1990",
       "symbol": "NVDA",
@@ -1764,23 +1783,6 @@
       "link": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html",
       "published_at": "2026-12-25T11:37:15+00:00",
       "read_at": "2026-12-25T12:40:46.417807+00:00",
-      "score": 100,
-      "impact": "偏多資訊",
-      "impact_code": "bullish",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:is nvidia stock a buy right now?",
-      "symbol": "NVDA",
-      "title": "Is Nvidia Stock a Buy Right Now?",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-buy-now-112003582.html",
-      "published_at": "2026-12-25T11:20:03+00:00",
-      "read_at": "2026-12-25T11:34:31.022830+00:00",
       "score": 100,
       "impact": "偏多資訊",
       "impact_code": "bullish",
