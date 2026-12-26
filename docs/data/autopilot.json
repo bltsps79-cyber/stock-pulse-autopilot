@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 103.1,
-    "cycle_count": 111,
-    "last_cycle_at": "2026-12-26T21:32:53.343627+00:00",
-    "last_cycle_ms": 762,
+    "uptime_hours": 104.0,
+    "cycle_count": 112,
+    "last_cycle_at": "2026-12-26T22:26:00.866772+00:00",
+    "last_cycle_ms": 814,
     "interval_sec": 300,
-    "news_read_total": 893,
+    "news_read_total": 894,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-26 16:32:53 ET"
+      "et_time": "2026-12-26 17:26:00 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -415,6 +415,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:micron stock is up more than 160% in 2026. should you wait until january to sell?",
+      "symbol": "NVDA",
+      "title": "Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-more-160-2026-214701833.html",
+      "published_at": "2026-12-26T21:47:01+00:00",
+      "read_at": "2026-12-26T22:26:00.866121+00:00",
+      "score": -100,
+      "impact": "偏空雜訊(觀察)",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:if i were in my 50s, these 3 dividend kings would be the core of my portfolio",
       "symbol": "NVDA",
@@ -1778,23 +1795,6 @@
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:a bursting bubble (no, not ai) threatens to crush president donald trump's economy and the bull market that's thrived under him in 2027",
-      "symbol": "NVDA",
-      "title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bursting-bubble-no-not-ai-092601533.html",
-      "published_at": "2026-12-26T09:26:01+00:00",
-      "read_at": "2026-12-26T10:07:27.113351+00:00",
-      "score": 100,
-      "impact": "偏多資訊",
-      "impact_code": "bullish",
       "catalysts": [],
       "is_hard_bull": false,
       "is_hard_bear": false,
