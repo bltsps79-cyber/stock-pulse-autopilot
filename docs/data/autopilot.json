@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 114.2,
-    "cycle_count": 124,
-    "last_cycle_at": "2026-12-27T08:37:03.150029+00:00",
-    "last_cycle_ms": 845,
+    "uptime_hours": 115.1,
+    "cycle_count": 125,
+    "last_cycle_at": "2026-12-27T09:30:46.941452+00:00",
+    "last_cycle_ms": 619,
     "interval_sec": 300,
-    "news_read_total": 913,
+    "news_read_total": 916,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-27 03:37:03 ET"
+      "et_time": "2026-12-27 04:30:46 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 9,
-    "hours_left": 5,
+    "hours_left": 4,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,57 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:nvidia stock has a history of big january price swings. here's what to expect for 2027.",
+      "symbol": "NVDA",
+      "title": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-history-big-january-092602060.html",
+      "published_at": "2026-12-27T09:26:02+00:00",
+      "read_at": "2026-12-27T09:30:46.940781+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:the ultimate dividend growth stock for investors in their 30s",
+      "symbol": "NVDA",
+      "title": "The Ultimate Dividend Growth Stock for Investors in Their 30s",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ultimate-dividend-growth-stock-investors-085702379.html",
+      "published_at": "2026-12-27T08:57:02+00:00",
+      "read_at": "2026-12-27T09:30:46.940797+00:00",
+      "score": 100,
+      "impact": "偏多資訊",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:nvidia stock is closing out a losing year. here's where i think it will be in 3 years.",
+      "symbol": "NVDA",
+      "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-closing-losing-heres-085702063.html",
+      "published_at": "2026-12-27T08:57:02+00:00",
+      "read_at": "2026-12-27T09:30:46.940814+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "GOOGL:uipath vs. sentinelone: here's what revenue trends over the last eight quarters reveal for investors",
       "symbol": "GOOGL",
@@ -1732,63 +1783,6 @@
       "impact_code": "neutral",
       "catalysts": [],
       "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:nvidia is down 24% and the rest of the s&p 500 is finally winning",
-      "symbol": "NVDA",
-      "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-24-rest-p-131828712.html",
-      "published_at": "2026-12-26T13:18:28+00:00",
-      "read_at": "2026-12-26T13:38:49.304604+00:00",
-      "score": 0,
-      "impact": "大盤雜訊(忽略)",
-      "impact_code": "neutral",
-      "catalysts": [
-        "大盤/媒體雜訊過濾"
-      ],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": true,
-      "triggered_action": null
-    },
-    {
-      "key": "AVGO:opinion: semis are “the area that could see more buybacks” this year. nvidia and broadcom holders should collect",
-      "symbol": "AVGO",
-      "title": "Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-semis-area-could-see-125057590.html",
-      "published_at": "2026-12-26T12:50:57+00:00",
-      "read_at": "2026-12-26T13:38:49.304346+00:00",
-      "score": 60,
-      "impact": "公司利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "宣布庫藏股回購"
-      ],
-      "is_hard_bull": true,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:opinion: semis are “the area that could see more buybacks” this year. nvidia and broadcom holders should collect",
-      "symbol": "NVDA",
-      "title": "Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-semis-area-could-see-125057590.html",
-      "published_at": "2026-12-26T12:50:57+00:00",
-      "read_at": "2026-12-26T13:38:49.304625+00:00",
-      "score": 60,
-      "impact": "公司利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "宣布庫藏股回購"
-      ],
-      "is_hard_bull": true,
       "is_hard_bear": false,
       "is_noise": false,
       "triggered_action": null
