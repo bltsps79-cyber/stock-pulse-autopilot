@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 119.2,
-    "cycle_count": 130,
-    "last_cycle_at": "2026-12-27T13:41:06.252734+00:00",
-    "last_cycle_ms": 887,
+    "uptime_hours": 120.0,
+    "cycle_count": 131,
+    "last_cycle_at": "2026-12-27T14:28:13.777310+00:00",
+    "last_cycle_ms": 814,
     "interval_sec": 300,
-    "news_read_total": 939,
+    "news_read_total": 940,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,15 +19,15 @@
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-27 08:41:06 ET"
+      "et_time": "2026-12-27 09:28:13 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
   "review_schedule": {
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
-    "days_left": 9,
-    "hours_left": 0,
+    "days_left": 8,
+    "hours_left": 23,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:trump's index-style stocks won as his namesake brand lost $3 billion: chart of the day",
+      "symbol": "NVDA",
+      "title": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/markets/article/trumps-index-style-stocks-won-as-his-namesake-brand-lost-3-billion-chart-of-the-day-140000459.html",
+      "published_at": "2026-12-27T14:00:00+00:00",
+      "read_at": "2026-12-27T14:28:13.776672+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "GOOGL:is it a good idea to buy alphabet stock before 2027? yes and no.",
       "symbol": "GOOGL",
@@ -1761,23 +1778,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/apple-made-twice-much-free-153840980.html",
       "published_at": "2026-12-26T15:38:40+00:00",
       "read_at": "2026-12-26T16:28:47.798774+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:apple made twice as much free cash flow as microsoft, meta, alphabet and amazon combined",
-      "symbol": "NVDA",
-      "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-made-twice-much-free-153840980.html",
-      "published_at": "2026-12-26T15:38:40+00:00",
-      "read_at": "2026-12-26T16:28:47.799169+00:00",
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
