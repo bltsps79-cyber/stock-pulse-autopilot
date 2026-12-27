@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 110.2,
-    "cycle_count": 120,
-    "last_cycle_at": "2026-12-27T04:42:22.336181+00:00",
-    "last_cycle_ms": 976,
+    "uptime_hours": 111.2,
+    "cycle_count": 121,
+    "last_cycle_at": "2026-12-27T05:37:31.682135+00:00",
+    "last_cycle_ms": 772,
     "interval_sec": 300,
-    "news_read_total": 906,
+    "news_read_total": 909,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-26 23:42:22 ET"
+      "et_time": "2026-12-27 00:37:31 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 9,
-    "hours_left": 9,
+    "hours_left": 8,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,57 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:nvidia's highest and lowest 2027 price targets are $220 apart. here's where i land.",
+      "symbol": "NVDA",
+      "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidias-highest-lowest-2027-price-052002259.html",
+      "published_at": "2026-12-27T05:20:02+00:00",
+      "read_at": "2026-12-27T05:37:31.681628+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:trump defends backing jensen huang: “i don’t want to preside over a depression.” is nvidia too big to fail?",
+      "symbol": "NVDA",
+      "title": "Trump Defends Backing Jensen Huang: “I Don’t Want to Preside Over a Depression.” Is Nvidia Too Big to Fail?",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/trump-defends-backing-jensen-huang-045340820.html",
+      "published_at": "2026-12-27T04:53:40+00:00",
+      "read_at": "2026-12-27T05:37:31.681642+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:taiwan's taiex forecast to reach 50,000 points in 2027",
+      "symbol": "NVDA",
+      "title": "Taiwan's Taiex forecast to reach 50,000 points in 2027",
+      "publisher": "IntelliNews",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/taiwans-taiex-forecast-reach-50-043620660.html",
+      "published_at": "2026-12-27T04:36:20+00:00",
+      "read_at": "2026-12-27T05:37:31.681651+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "VRT:3 export stocks with limited china exposure as recession fears rise",
       "symbol": "VRT",
@@ -1740,61 +1791,6 @@
         "宣布庫藏股回購"
       ],
       "is_hard_bull": true,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "GOOGL:big tech’s buybacks have collapsed this year. that cash is “flowing into the microns,” per josh brown",
-      "symbol": "GOOGL",
-      "title": "Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/big-tech-buybacks-collapsed-cash-122019223.html",
-      "published_at": "2026-12-26T12:20:19+00:00",
-      "read_at": "2026-12-26T13:38:49.304508+00:00",
-      "score": 60,
-      "impact": "公司利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "宣布庫藏股回購"
-      ],
-      "is_hard_bull": true,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "AMZN:got $1,000? 2 magnificent ai stocks to buy before 2027.",
-      "symbol": "AMZN",
-      "title": "Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/technology/ai/articles/got-1-000-2-magnificent-122002780.html",
-      "published_at": "2026-12-26T12:20:02+00:00",
-      "read_at": "2026-12-26T12:37:18.160495+00:00",
-      "score": 0,
-      "impact": "大盤雜訊(忽略)",
-      "impact_code": "neutral",
-      "catalysts": [
-        "大盤/媒體雜訊過濾"
-      ],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": true,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:spacex could become nvidia’s biggest customer in 2027. here’s what it means for the chipmaker.",
-      "symbol": "NVDA",
-      "title": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/technology/articles/spacex-could-become-nvidia-biggest-120501099.html",
-      "published_at": "2026-12-26T12:05:01+00:00",
-      "read_at": "2026-12-26T12:37:18.160777+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
       "is_hard_bear": false,
       "is_noise": false,
       "triggered_action": null
