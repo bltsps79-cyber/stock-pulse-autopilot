@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 112.2,
-    "cycle_count": 122,
-    "last_cycle_at": "2026-12-27T06:42:08.802326+00:00",
-    "last_cycle_ms": 799,
+    "uptime_hours": 113.3,
+    "cycle_count": 123,
+    "last_cycle_at": "2026-12-27T07:46:50.197302+00:00",
+    "last_cycle_ms": 944,
     "interval_sec": 300,
-    "news_read_total": 909,
+    "news_read_total": 911,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-27 01:42:08 ET"
+      "et_time": "2026-12-27 02:46:50 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 9,
-    "hours_left": 7,
+    "hours_left": 6,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,40 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:the last time nvidia was this far below its high, it took 6 months to recover. here's what that could mean for 2027.",
+      "symbol": "NVDA",
+      "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/last-time-nvidia-far-below-072901205.html",
+      "published_at": "2026-12-27T07:29:01+00:00",
+      "read_at": "2026-12-27T07:46:50.196108+00:00",
+      "score": 100,
+      "impact": "偏多資訊",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:the $120.5 billion deal linking spacex and anthropic, and what it could mean for both stocks by year-end 2027",
+      "symbol": "NVDA",
+      "title": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/technology/ai/articles/120-5-billion-deal-linking-064002721.html",
+      "published_at": "2026-12-27T06:40:02+00:00",
+      "read_at": "2026-12-27T07:46:50.196164+00:00",
+      "score": 100,
+      "impact": "偏多資訊",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:nvidia's highest and lowest 2027 price targets are $220 apart. here's where i land.",
       "symbol": "NVDA",
@@ -1755,42 +1789,6 @@
       "impact_code": "bullish",
       "catalysts": [],
       "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "AMZN:hyperscaler profits are “flowing into the microns and the sandisks,” per josh brown. their capex plans are the real guidance",
-      "symbol": "AMZN",
-      "title": "Hyperscaler Profits Are “Flowing Into the Microns and the Sandisks,” per Josh Brown. Their Capex Plans Are the Real Guidance",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/hyperscaler-profits-flowing-microns-sandisks-122110662.html",
-      "published_at": "2026-12-26T12:21:10+00:00",
-      "read_at": "2026-12-26T13:38:49.304235+00:00",
-      "score": 100,
-      "impact": "偏多資訊",
-      "impact_code": "bullish",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "AMZN:big tech’s buybacks have collapsed this year. that cash is “flowing into the microns,” per josh brown",
-      "symbol": "AMZN",
-      "title": "Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/big-tech-buybacks-collapsed-cash-122019223.html",
-      "published_at": "2026-12-26T12:20:19+00:00",
-      "read_at": "2026-12-26T13:38:49.304276+00:00",
-      "score": 60,
-      "impact": "公司利多催化",
-      "impact_code": "bullish",
-      "catalysts": [
-        "宣布庫藏股回購"
-      ],
-      "is_hard_bull": true,
       "is_hard_bear": false,
       "is_noise": false,
       "triggered_action": null
