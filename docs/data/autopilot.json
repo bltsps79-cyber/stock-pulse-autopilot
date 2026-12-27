@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 113.3,
-    "cycle_count": 123,
-    "last_cycle_at": "2026-12-27T07:46:50.197302+00:00",
-    "last_cycle_ms": 944,
+    "uptime_hours": 114.2,
+    "cycle_count": 124,
+    "last_cycle_at": "2026-12-27T08:37:03.150029+00:00",
+    "last_cycle_ms": 845,
     "interval_sec": 300,
-    "news_read_total": 911,
+    "news_read_total": 913,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-27 02:46:50 ET"
+      "et_time": "2026-12-27 03:37:03 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 9,
-    "hours_left": 6,
+    "hours_left": 5,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,40 @@
     }
   ],
   "news_log": [
+    {
+      "key": "GOOGL:uipath vs. sentinelone: here's what revenue trends over the last eight quarters reveal for investors",
+      "symbol": "GOOGL",
+      "title": "UiPath vs. SentinelOne: Here's What Revenue Trends Over the Last Eight Quarters Reveal for Investors",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/uipath-vs-sentinelone-heres-revenue-083036100.html",
+      "published_at": "2026-12-27T08:30:36+00:00",
+      "read_at": "2026-12-27T08:37:03.149240+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
+    {
+      "key": "AMZN:uipath vs. sentinelone: here's what revenue trends over the last eight quarters reveal for investors",
+      "symbol": "AMZN",
+      "title": "UiPath vs. SentinelOne: Here's What Revenue Trends Over the Last Eight Quarters Reveal for Investors",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/uipath-vs-sentinelone-heres-revenue-083036100.html",
+      "published_at": "2026-12-27T08:30:36+00:00",
+      "read_at": "2026-12-27T08:37:03.149381+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:the last time nvidia was this far below its high, it took 6 months to recover. here's what that could mean for 2027.",
       "symbol": "NVDA",
@@ -1755,40 +1789,6 @@
         "宣布庫藏股回購"
       ],
       "is_hard_bull": true,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "AVGO:if anthropic and broadcom are both worth $2 trillion, alphabet stock is a screaming buy",
-      "symbol": "AVGO",
-      "title": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-broadcom-both-worth-2-125002951.html",
-      "published_at": "2026-12-26T12:50:02+00:00",
-      "read_at": "2026-12-26T13:38:49.304363+00:00",
-      "score": 100,
-      "impact": "偏多資訊",
-      "impact_code": "bullish",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "GOOGL:if anthropic and broadcom are both worth $2 trillion, alphabet stock is a screaming buy",
-      "symbol": "GOOGL",
-      "title": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-broadcom-both-worth-2-125002951.html",
-      "published_at": "2026-12-26T12:50:02+00:00",
-      "read_at": "2026-12-26T13:38:49.304489+00:00",
-      "score": 100,
-      "impact": "偏多資訊",
-      "impact_code": "bullish",
-      "catalysts": [],
-      "is_hard_bull": false,
       "is_hard_bear": false,
       "is_noise": false,
       "triggered_action": null
