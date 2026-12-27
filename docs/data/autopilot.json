@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 109.3,
-    "cycle_count": 119,
-    "last_cycle_at": "2026-12-27T03:42:36.865499+00:00",
-    "last_cycle_ms": 965,
+    "uptime_hours": 110.2,
+    "cycle_count": 120,
+    "last_cycle_at": "2026-12-27T04:42:22.336181+00:00",
+    "last_cycle_ms": 976,
     "interval_sec": 300,
-    "news_read_total": 905,
+    "news_read_total": 906,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-26 22:42:36 ET"
+      "et_time": "2026-12-26 23:42:22 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 9,
-    "hours_left": 10,
+    "hours_left": 9,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "VRT:3 export stocks with limited china exposure as recession fears rise",
+      "symbol": "VRT",
+      "title": "3 Export Stocks With Limited China Exposure as Recession Fears Rise",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-export-stocks-limited-china-040925553.html",
+      "published_at": "2026-12-27T04:09:25+00:00",
+      "read_at": "2026-12-27T04:42:22.335722+00:00",
+      "score": -100,
+      "impact": "偏空雜訊(觀察)",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:after its big ipo, is spacex set up for a big 2027?",
       "symbol": "NVDA",
@@ -1773,23 +1790,6 @@
       "link": "https://finance.yahoo.com/technology/articles/spacex-could-become-nvidia-biggest-120501099.html",
       "published_at": "2026-12-26T12:05:01+00:00",
       "read_at": "2026-12-26T12:37:18.160777+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "ETN:vertiv holdings co is 16% of a $3.2 billion fund’s stock portfolio. it’s fallen 23% since sept. 30",
-      "symbol": "ETN",
-      "title": "Vertiv Holdings Co Is 16% of a $3.2 Billion Fund’s Stock Portfolio. It’s Fallen 23% Since Sept. 30",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/vertiv-holdings-co-16-3-115027303.html",
-      "published_at": "2026-12-26T11:50:27+00:00",
-      "read_at": "2026-12-26T12:37:18.160680+00:00",
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
