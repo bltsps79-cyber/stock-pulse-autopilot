@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 129.0,
-    "cycle_count": 143,
-    "last_cycle_at": "2026-12-27T23:25:49.442254+00:00",
-    "last_cycle_ms": 755,
+    "uptime_hours": 129.5,
+    "cycle_count": 144,
+    "last_cycle_at": "2026-12-27T23:58:56.355117+00:00",
+    "last_cycle_ms": 692,
     "interval_sec": 300,
-    "news_read_total": 1022,
+    "news_read_total": 1023,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-27 18:25:49 ET"
+      "et_time": "2026-12-27 18:58:56 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 8,
-    "hours_left": 15,
+    "hours_left": 14,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:rocket lab just closed its $8 billion iridium deal. here's what the combined company earns -- and what i'd pay for the stock.",
+      "symbol": "NVDA",
+      "title": "Rocket Lab Just Closed Its $8 Billion Iridium Deal. Here's What the Combined Company Earns -- and What I'd Pay for the Stock.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-just-closed-8-232002014.html",
+      "published_at": "2026-12-27T23:20:02+00:00",
+      "read_at": "2026-12-27T23:58:56.354570+00:00",
+      "score": 100,
+      "impact": "偏多資訊",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "GOOGL:google rolls out gemini safeguards as ai encryption fears rattle wall street",
       "symbol": "GOOGL",
@@ -1772,23 +1789,6 @@
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:5 dividend stocks to hold for the next 5 years",
-      "symbol": "NVDA",
-      "title": "5 Dividend Stocks to Hold for the Next 5 Years",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-stocks-hold-next-145002013.html",
-      "published_at": "2026-12-27T14:50:02+00:00",
-      "read_at": "2026-12-27T15:03:26.712324+00:00",
-      "score": 100,
-      "impact": "偏多資訊",
-      "impact_code": "bullish",
       "catalysts": [],
       "is_hard_bull": false,
       "is_hard_bear": false,
