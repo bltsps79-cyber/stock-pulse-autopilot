@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 130.5,
-    "cycle_count": 145,
-    "last_cycle_at": "2026-12-28T00:59:40.172208+00:00",
-    "last_cycle_ms": 630,
+    "uptime_hours": 131.6,
+    "cycle_count": 146,
+    "last_cycle_at": "2026-12-28T02:04:20.444231+00:00",
+    "last_cycle_ms": 985,
     "interval_sec": 300,
-    "news_read_total": 1028,
+    "news_read_total": 1030,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2026-12-27 19:59:40 ET"
+      "et_time": "2026-12-27 21:04:20 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 8,
-    "hours_left": 13,
+    "hours_left": 12,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,42 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:trump says china chip bill is ‘bad and dangerous’ but will let it pass – nvda, amd, intc stocks slip, while usar, uuuu, mp shares gain",
+      "symbol": "NVDA",
+      "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+      "publisher": "Stocktwits",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
+      "published_at": "2026-12-28T01:52:20+00:00",
+      "read_at": "2026-12-28T02:04:20.443556+00:00",
+      "score": 100,
+      "impact": "偏多資訊",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:3 chip stocks tied to non china ai demand after new us export curbs",
+      "symbol": "NVDA",
+      "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html",
+      "published_at": "2026-12-28T01:05:26+00:00",
+      "read_at": "2026-12-28T02:04:20.443575+00:00",
+      "score": 100,
+      "impact": "公司利多催化",
+      "impact_code": "bullish",
+      "catalysts": [
+        "AI 訂單強勁"
+      ],
+      "is_hard_bull": true,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "GOOGL:five weeks after its ipo, anthropic still has no investment-grade credit rating. that’s a problem as ai debt markets cool",
       "symbol": "GOOGL",
@@ -1757,42 +1793,6 @@
       "is_hard_bull": false,
       "is_hard_bear": false,
       "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:amd fell 6.2% in a week on new chip curbs. its $17 billion forecast is the real test",
-      "symbol": "NVDA",
-      "title": "AMD Fell 6.2% in a Week on New Chip Curbs. Its $17 Billion Forecast Is the Real Test",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/amd-fell-6-2-week-152009002.html",
-      "published_at": "2026-12-27T15:20:09+00:00",
-      "read_at": "2026-12-27T15:59:42.111793+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:2 monster ai chip stocks to buy for 2027",
-      "symbol": "NVDA",
-      "title": "2 Monster AI Chip Stocks to Buy for 2027",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/technology/ai/articles/2-monster-ai-chip-stocks-152002560.html",
-      "published_at": "2026-12-27T15:20:02+00:00",
-      "read_at": "2026-12-27T15:59:42.111827+00:00",
-      "score": 0,
-      "impact": "大盤雜訊(忽略)",
-      "impact_code": "neutral",
-      "catalysts": [
-        "大盤/媒體雜訊過濾"
-      ],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": true,
       "triggered_action": null
     }
   ],
