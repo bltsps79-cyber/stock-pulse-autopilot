@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 160.3,
-    "cycle_count": 170,
-    "last_cycle_at": "2026-12-29T06:48:34.956334+00:00",
-    "last_cycle_ms": 848,
+    "uptime_hours": 161.6,
+    "cycle_count": 171,
+    "last_cycle_at": "2026-12-29T08:05:35.816004+00:00",
+    "last_cycle_ms": 681,
     "interval_sec": 300,
-    "news_read_total": 1251,
+    "news_read_total": 1252,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市",
-      "et_time": "2026-12-29 01:48:34 ET"
+      "et_time": "2026-12-29 03:05:35 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 7,
-    "hours_left": 7,
+    "hours_left": 6,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:bloom energy stock soared 150% in 2026. here's why i'd still buy it in 2027.",
+      "symbol": "NVDA",
+      "title": "Bloom Energy Stock Soared 150% in 2026. Here's Why I'd Still Buy It in 2027.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-soared-150-075002203.html",
+      "published_at": "2026-12-29T07:50:02+00:00",
+      "read_at": "2026-12-29T08:05:35.815465+00:00",
+      "score": 100,
+      "impact": "偏多資訊",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "GOOGL:trump’s power to move wall street is fading, says analyst — flags bigger threats to markets in 2027",
       "symbol": "GOOGL",
@@ -1765,23 +1782,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html",
       "published_at": "2026-12-28T18:29:42+00:00",
       "read_at": "2026-12-28T18:41:02.759218+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "TSM:cathie wood buys $9 million in tsmc stock, trims tesla and nvidia",
-      "symbol": "TSM",
-      "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html",
-      "published_at": "2026-12-28T18:29:42+00:00",
-      "read_at": "2026-12-28T18:41:02.759245+00:00",
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
