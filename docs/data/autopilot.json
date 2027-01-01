@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 231.0,
-    "cycle_count": 240,
-    "last_cycle_at": "2027-01-01T05:26:39.531040+00:00",
-    "last_cycle_ms": 1071,
+    "uptime_hours": 231.9,
+    "cycle_count": 241,
+    "last_cycle_at": "2027-01-01T06:22:14.726535+00:00",
+    "last_cycle_ms": 922,
     "interval_sec": 300,
-    "news_read_total": 1966,
+    "news_read_total": 1967,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市",
-      "et_time": "2027-01-01 00:26:39 ET"
+      "et_time": "2027-01-01 01:22:14 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 4,
-    "hours_left": 9,
+    "hours_left": 8,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:should you forget ionq and buy this other quantum computing stock instead?",
+      "symbol": "NVDA",
+      "title": "Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/forget-ionq-buy-other-quantum-052003253.html",
+      "published_at": "2027-01-01T05:20:03+00:00",
+      "read_at": "2027-01-01T06:22:14.725916+00:00",
+      "score": 100,
+      "impact": "偏多資訊",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "GOOGL:broadcom, marvell or google? michael burry picks a winner on nvidia’s fall",
       "symbol": "GOOGL",
@@ -1768,25 +1785,6 @@
       "is_hard_bull": false,
       "is_hard_bear": false,
       "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:2 things nvidia has to do in 2027 to hit wall street's $217 price target",
-      "symbol": "NVDA",
-      "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/2-things-nvidia-2027-hit-170501561.html",
-      "published_at": "2026-12-31T17:05:01+00:00",
-      "read_at": "2026-12-31T17:15:50.502971+00:00",
-      "score": 0,
-      "impact": "大盤雜訊(忽略)",
-      "impact_code": "neutral",
-      "catalysts": [
-        "大盤/媒體雜訊過濾"
-      ],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": true,
       "triggered_action": null
     }
   ],
