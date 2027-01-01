@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 247.6,
-    "cycle_count": 257,
-    "last_cycle_at": "2027-01-01T22:02:08.800227+00:00",
-    "last_cycle_ms": 885,
+    "uptime_hours": 248.6,
+    "cycle_count": 258,
+    "last_cycle_at": "2027-01-01T23:01:44.622538+00:00",
+    "last_cycle_ms": 1174,
     "interval_sec": 300,
-    "news_read_total": 2075,
+    "news_read_total": 2076,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "after",
       "label": "美股盤後交易",
-      "et_time": "2027-01-01 17:02:08 ET"
+      "et_time": "2027-01-01 18:01:44 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 3,
-    "hours_left": 16,
+    "hours_left": 15,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "GOOGL:pff charges 0.45% and yields about 6.4%. global x’s preferred stock etf charges 0.23% and yields about 7.3%",
+      "symbol": "GOOGL",
+      "title": "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pff-charges-0-45-yields-223329450.html",
+      "published_at": "2027-01-01T22:33:29+00:00",
+      "read_at": "2027-01-01T23:01:44.621873+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:what warren buffett's investing philosophy can teach stock buyers in 2027",
       "symbol": "NVDA",
@@ -1761,23 +1778,6 @@
       "read_at": "2027-01-01T13:50:58.144640+00:00",
       "score": 0,
       "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "AVGO:will jpmorgan's jepq hold up when stocks fall?",
-      "symbol": "AVGO",
-      "title": "Will JPMorgan's JEPQ Hold Up When Stocks Fall?",
-      "publisher": "Trefis",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgans-jepq-hold-stocks-fall-123549027.html",
-      "published_at": "2027-01-01T12:35:49+00:00",
-      "read_at": "2027-01-01T13:50:58.144477+00:00",
-      "score": -100,
-      "impact": "偏空雜訊(觀察)",
       "impact_code": "neutral",
       "catalysts": [],
       "is_hard_bull": false,
