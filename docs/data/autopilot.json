@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 231.9,
-    "cycle_count": 241,
-    "last_cycle_at": "2027-01-01T06:22:14.726535+00:00",
-    "last_cycle_ms": 922,
+    "uptime_hours": 233.3,
+    "cycle_count": 242,
+    "last_cycle_at": "2027-01-01T07:43:59.943790+00:00",
+    "last_cycle_ms": 760,
     "interval_sec": 300,
-    "news_read_total": 1967,
+    "news_read_total": 1968,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市",
-      "et_time": "2027-01-01 01:22:14 ET"
+      "et_time": "2027-01-01 02:43:59 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 4,
-    "hours_left": 8,
+    "hours_left": 6,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "GOOGL:this mag 7 dividend stock whipsawed in 2026. how to play it in 2027.",
+      "symbol": "GOOGL",
+      "title": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
+      "publisher": "Barchart",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-dividend-stock-whipsawed-003003373.html",
+      "published_at": "2027-01-01T00:30:03+00:00",
+      "read_at": "2027-01-01T07:43:59.942876+00:00",
+      "score": 100,
+      "impact": "偏多資訊",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:should you forget ionq and buy this other quantum computing stock instead?",
       "symbol": "NVDA",
@@ -1764,23 +1781,6 @@
       "score": 100,
       "impact": "偏多資訊",
       "impact_code": "bullish",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:ford's biggest headache could become a little less painful",
-      "symbol": "NVDA",
-      "title": "Ford's Biggest Headache Could Become a Little Less Painful",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fords-biggest-headache-could-become-170501313.html",
-      "published_at": "2026-12-31T17:05:01+00:00",
-      "read_at": "2026-12-31T17:15:50.502959+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
       "catalysts": [],
       "is_hard_bull": false,
       "is_hard_bear": false,
