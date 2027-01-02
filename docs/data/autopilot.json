@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 251.4,
-    "cycle_count": 261,
-    "last_cycle_at": "2027-01-02T01:50:06.693135+00:00",
-    "last_cycle_ms": 895,
+    "uptime_hours": 252.2,
+    "cycle_count": 262,
+    "last_cycle_at": "2027-01-02T02:40:13.519317+00:00",
+    "last_cycle_ms": 797,
     "interval_sec": 300,
-    "news_read_total": 2084,
+    "news_read_total": 2085,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市",
-      "et_time": "2027-01-01 20:50:06 ET"
+      "et_time": "2027-01-01 21:40:13 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 3,
-    "hours_left": 12,
+    "hours_left": 11,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:cathie wood dumped nvidia stock for $1 billion tech bet in 2026",
+      "symbol": "NVDA",
+      "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumped-nvidia-stock-021700842.html",
+      "published_at": "2027-01-02T02:17:00+00:00",
+      "read_at": "2027-01-02T02:40:13.518588+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:microsoft, costco, and micron have gone decades without a stock split. here's the one i think goes first.",
       "symbol": "NVDA",
@@ -1758,23 +1775,6 @@
       "score": 0,
       "impact": "中性資訊",
       "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "GOOGL:how long does $2 million last if ai crashes?",
-      "symbol": "GOOGL",
-      "title": "How Long Does $2 Million Last If AI Crashes?",
-      "publisher": "Trefis",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/long-does-2-million-last-130028502.html",
-      "published_at": "2027-01-01T13:00:28+00:00",
-      "read_at": "2027-01-01T13:50:58.144592+00:00",
-      "score": 100,
-      "impact": "偏多資訊",
-      "impact_code": "bullish",
       "catalysts": [],
       "is_hard_bull": false,
       "is_hard_bear": false,
