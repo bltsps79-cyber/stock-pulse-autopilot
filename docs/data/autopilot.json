@@ -5,10 +5,10 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 253.2,
-    "cycle_count": 263,
-    "last_cycle_at": "2027-01-02T03:39:35.916880+00:00",
-    "last_cycle_ms": 1063,
+    "uptime_hours": 254.2,
+    "cycle_count": 264,
+    "last_cycle_at": "2027-01-02T04:39:44.932816+00:00",
+    "last_cycle_ms": 866,
     "interval_sec": 300,
     "news_read_total": 2086,
     "total_actions": 6,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市",
-      "et_time": "2027-01-01 22:39:35 ET"
+      "et_time": "2027-01-01 23:39:44 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 3,
-    "hours_left": 10,
+    "hours_left": 9,
     "is_review_due": false,
     "completed_reviews": 1
   },
