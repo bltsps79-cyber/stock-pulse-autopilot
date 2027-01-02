@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 249.5,
-    "cycle_count": 259,
-    "last_cycle_at": "2027-01-01T23:59:24.796060+00:00",
-    "last_cycle_ms": 919,
+    "uptime_hours": 250.4,
+    "cycle_count": 260,
+    "last_cycle_at": "2027-01-02T00:54:35.707759+00:00",
+    "last_cycle_ms": 602,
     "interval_sec": 300,
-    "news_read_total": 2079,
+    "news_read_total": 2081,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "after",
       "label": "美股盤後交易",
-      "et_time": "2027-01-01 18:59:24 ET"
+      "et_time": "2027-01-01 19:54:35 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 3,
-    "hours_left": 14,
+    "hours_left": 13,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,40 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:inflation is running hot. 3 ways retirees can protect their income in 2027.",
+      "symbol": "NVDA",
+      "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/economy/articles/inflation-running-hot-3-ways-002802998.html",
+      "published_at": "2027-01-02T00:28:02+00:00",
+      "read_at": "2027-01-02T00:54:35.707094+00:00",
+      "score": -100,
+      "impact": "偏空雜訊(觀察)",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:nvidia stock and california tech shares after the tax fight ముగ",
+      "symbol": "NVDA",
+      "title": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html",
+      "published_at": "2027-01-02T00:12:31+00:00",
+      "read_at": "2027-01-02T00:54:35.707109+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:amd was an $11 stock 10 years ago. here’s what a $1,000 investment became",
       "symbol": "NVDA",
@@ -1749,40 +1783,6 @@
       "is_hard_bull": false,
       "is_hard_bear": false,
       "is_noise": true,
-      "triggered_action": null
-    },
-    {
-      "key": "AVGO:own nvidia? its recovery waits on trust, not rates",
-      "symbol": "AVGO",
-      "title": "Own Nvidia? Its Recovery Waits On Trust, Not Rates",
-      "publisher": "Trefis",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/own-nvidia-recovery-waits-trust-125532674.html",
-      "published_at": "2027-01-01T12:55:32+00:00",
-      "read_at": "2027-01-01T13:50:58.144456+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:own nvidia? its recovery waits on trust, not rates",
-      "symbol": "NVDA",
-      "title": "Own Nvidia? Its Recovery Waits On Trust, Not Rates",
-      "publisher": "Trefis",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/own-nvidia-recovery-waits-trust-125532674.html",
-      "published_at": "2027-01-01T12:55:32+00:00",
-      "read_at": "2027-01-01T13:50:58.144770+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
       "triggered_action": null
     }
   ],
