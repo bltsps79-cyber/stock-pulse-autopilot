@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 252.2,
-    "cycle_count": 262,
-    "last_cycle_at": "2027-01-02T02:40:13.519317+00:00",
-    "last_cycle_ms": 797,
+    "uptime_hours": 253.2,
+    "cycle_count": 263,
+    "last_cycle_at": "2027-01-02T03:39:35.916880+00:00",
+    "last_cycle_ms": 1063,
     "interval_sec": 300,
-    "news_read_total": 2085,
+    "news_read_total": 2086,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市",
-      "et_time": "2027-01-01 21:40:13 ET"
+      "et_time": "2027-01-01 22:39:35 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 3,
-    "hours_left": 11,
+    "hours_left": 10,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,23 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:nvidia is down 28% for 2026. here's what history says about the year after a down year. (hint: it's a smart time to buy)",
+      "symbol": "NVDA",
+      "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-28-2026-heres-032002570.html",
+      "published_at": "2027-01-02T03:20:02+00:00",
+      "read_at": "2027-01-02T03:39:35.916232+00:00",
+      "score": 100,
+      "impact": "偏多資訊",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:cathie wood dumped nvidia stock for $1 billion tech bet in 2026",
       "symbol": "NVDA",
@@ -1758,23 +1775,6 @@
       "score": 100,
       "impact": "偏多資訊",
       "impact_code": "bullish",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "AMZN:grand theft auto vi sales won't decide take-two stock",
-      "symbol": "AMZN",
-      "title": "Grand Theft Auto VI Sales Won't Decide Take-Two Stock",
-      "publisher": "Trefis",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/grand-theft-auto-vi-sales-130028472.html",
-      "published_at": "2027-01-01T13:00:28+00:00",
-      "read_at": "2027-01-01T13:50:58.144529+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
       "catalysts": [],
       "is_hard_bull": false,
       "is_hard_bear": false,
