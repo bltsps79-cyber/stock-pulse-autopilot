@@ -5,12 +5,12 @@
     "storage": "GitHub 24/7 雲端永久保存 (每 30 分鐘巡航 · 僅開盤下單)",
     "started_at": "2026-12-22T14:27:36.664958+00:00",
     "start_date": "2026-12-22",
-    "uptime_hours": 259.7,
-    "cycle_count": 270,
-    "last_cycle_at": "2027-01-02T10:09:44.924395+00:00",
-    "last_cycle_ms": 731,
+    "uptime_hours": 260.5,
+    "cycle_count": 271,
+    "last_cycle_at": "2027-01-02T11:00:18.898764+00:00",
+    "last_cycle_ms": 913,
     "interval_sec": 300,
-    "news_read_total": 2101,
+    "news_read_total": 2104,
     "total_actions": 6,
     "dynamic_actions": 1,
     "trades_tonight": 0,
@@ -19,7 +19,7 @@
     "session": {
       "code": "closed",
       "label": "美股休市（週末）",
-      "et_time": "2027-01-02 05:09:44 ET"
+      "et_time": "2027-01-02 06:00:18 ET"
     },
     "public_url": "https://stephen0002-stock-pulse-autopilot.static.hf.space"
   },
@@ -27,7 +27,7 @@
     "review_due_date": "2027-01-05",
     "review_due_at": "2027-01-05T14:27:36.664958+00:00",
     "days_left": 3,
-    "hours_left": 4,
+    "hours_left": 3,
     "is_review_due": false,
     "completed_reviews": 1
   },
@@ -415,6 +415,59 @@
     }
   ],
   "news_log": [
+    {
+      "key": "NVDA:2 reasons to buy nvidia stock in the new year and 1 reason to sell",
+      "symbol": "NVDA",
+      "title": "2 Reasons to Buy Nvidia Stock in the New Year and 1 Reason to Sell",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/2-reasons-buy-nvidia-stock-102502591.html",
+      "published_at": "2027-01-02T10:25:02+00:00",
+      "read_at": "2027-01-02T11:00:18.898077+00:00",
+      "score": 0,
+      "impact": "中性資訊",
+      "impact_code": "neutral",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:warren buffett said buy this vanguard index fund -- it could turn $500 per month into $961,000",
+      "symbol": "NVDA",
+      "title": "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-buy-vanguard-101302817.html",
+      "published_at": "2027-01-02T10:13:02+00:00",
+      "read_at": "2027-01-02T11:00:18.898090+00:00",
+      "score": 100,
+      "impact": "偏多資訊",
+      "impact_code": "bullish",
+      "catalysts": [],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": false,
+      "triggered_action": null
+    },
+    {
+      "key": "NVDA:nvidia stock investors just got great news from wall street (hint: analysts expect the stock to soar)",
+      "symbol": "NVDA",
+      "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-investors-just-got-100801611.html",
+      "published_at": "2027-01-02T10:08:01+00:00",
+      "read_at": "2027-01-02T11:00:18.898104+00:00",
+      "score": 0,
+      "impact": "大盤雜訊(忽略)",
+      "impact_code": "neutral",
+      "catalysts": [
+        "大盤/媒體雜訊過濾"
+      ],
+      "is_hard_bull": false,
+      "is_hard_bear": false,
+      "is_noise": true,
+      "triggered_action": null
+    },
     {
       "key": "NVDA:prediction: amd will be a $1 trillion company in 2027",
       "symbol": "NVDA",
@@ -1732,59 +1785,6 @@
       "is_hard_bull": false,
       "is_hard_bear": false,
       "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "TSM:cathie wood’s ark kept adding taiwan semiconductor shares in late 2026. tsm stock jumped 13% for the year, then slid 7% in december",
-      "symbol": "TSM",
-      "title": "Cathie Wood’s ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-kept-adding-150525236.html",
-      "published_at": "2027-01-01T15:05:25+00:00",
-      "read_at": "2027-01-01T15:41:57.729470+00:00",
-      "score": 0,
-      "impact": "中性資訊",
-      "impact_code": "neutral",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "NVDA:opinion: nvidia and micron are “grossly under appreciated” while carrying half of 2027 profit growth, per daniel newman",
-      "symbol": "NVDA",
-      "title": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-micron-grossly-under-144233426.html",
-      "published_at": "2027-01-01T14:42:33+00:00",
-      "read_at": "2027-01-01T15:41:57.729457+00:00",
-      "score": 100,
-      "impact": "偏多資訊",
-      "impact_code": "bullish",
-      "catalysts": [],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": false,
-      "triggered_action": null
-    },
-    {
-      "key": "AVGO:nvidia is at 9.3 times forward earnings, and wall street is losing interest",
-      "symbol": "AVGO",
-      "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-9-3-times-forward-143714218.html",
-      "published_at": "2027-01-01T14:37:14+00:00",
-      "read_at": "2027-01-01T15:41:57.729313+00:00",
-      "score": 0,
-      "impact": "大盤雜訊(忽略)",
-      "impact_code": "neutral",
-      "catalysts": [
-        "大盤/媒體雜訊過濾"
-      ],
-      "is_hard_bull": false,
-      "is_hard_bear": false,
-      "is_noise": true,
       "triggered_action": null
     }
   ],
